@@ -494,7 +494,7 @@ img, svg {
   background: #38A37E;
 }
 
-/* Apple Watch Mint Companion Widget (Keynote Slide 07) */
+/* Apple Watch Mint Companion Widget (True 46mm Proportion: ~1 : 1.18) */
 .watch-stage {
   display: flex;
   align-items: center;
@@ -503,38 +503,40 @@ img, svg {
 
 .watch-hardware {
   position: relative;
-  width: 142px;
+  width: 128px;
   flex-shrink: 0;
-  padding: 12px 0;
+  padding: 6px 0;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
 .watch-band {
-  width: 78px;
-  height: 16px;
-  background: linear-gradient(180deg, #86D6B9, #67BE9E);
+  width: 68px;
+  height: 18px;
+  background: linear-gradient(90deg, #62B996 0%, #87D9B9 50%, #5BB18E 100%);
+  box-shadow: inset 0 0 6px rgba(17, 68, 48, 0.16);
 }
-.watch-band.top { border-radius: 10px 10px 2px 2px; }
-.watch-band.bottom { border-radius: 2px 2px 10px 10px; }
+.watch-band.top { border-radius: 12px 12px 2px 2px; margin-bottom: -3px; }
+.watch-band.bottom { border-radius: 2px 2px 12px 12px; margin-top: -3px; }
 
 .watch-case {
   position: relative;
-  width: 132px;
-  height: 154px;
-  border-radius: 30px;
-  background: linear-gradient(145deg, #E2E8E5 0%, #B7C2BD 100%);
+  width: 120px;
+  height: 142px;
+  border-radius: 29px;
+  background: linear-gradient(145deg, #E2E8E5 0%, #B4C0BB 100%);
   padding: 5px;
   box-shadow: 0 12px 26px rgba(20, 41, 33, 0.2);
+  z-index: 2;
 }
 
 .watch-crown {
   position: absolute;
-  right: -6px;
-  top: 34px;
-  width: 6px;
-  height: 26px;
+  right: -5.5px;
+  top: 32px;
+  width: 5.5px;
+  height: 24px;
   border-radius: 0 4px 4px 0;
   background: linear-gradient(180deg, #D5DCDA, #9AA5A0);
   border-right: 2px solid #E05A47;
@@ -543,9 +545,9 @@ img, svg {
 .watch-oled {
   width: 100%;
   height: 100%;
-  border-radius: 25px;
+  border-radius: 24px;
   background: radial-gradient(circle at 50% 42%, #0F261D 0%, #07120E 100%);
-  padding: 9px 10px;
+  padding: 8px 8px 7px;
   color: #FFFFFF;
   display: flex;
   flex-direction: column;
@@ -558,16 +560,16 @@ img, svg {
   width: 100%;
   display: flex;
   justify-content: space-between;
-  font-size: 0.6875rem;
+  font-size: 0.65rem;
   font-weight: 700;
 }
 
 .watch-pet-ring {
-  width: 64px;
-  height: 64px;
+  width: 54px;
+  height: 54px;
   border-radius: 50%;
   overflow: hidden;
-  border: 2.5px solid #6DD5AB;
+  border: 2px solid #6DD5AB;
   background: #EAF6F0;
 }
 
@@ -578,12 +580,12 @@ img, svg {
 }
 
 .watch-prompt-pill {
-  padding: 2px 8px;
+  padding: 2px 7px;
   border-radius: 999px;
   background: rgba(109, 213, 171, 0.2);
   border: 1px solid rgba(109, 213, 171, 0.45);
   color: #9FF0CC;
-  font-size: 0.625rem;
+  font-size: 0.6rem;
   font-weight: 700;
   white-space: nowrap;
   max-width: 100%;
@@ -597,16 +599,16 @@ img, svg {
   color: #FFFFFF;
 }
 
-/* Smart Fitness Band Companion Hardware UI (Slender Vertical Capsule AMOLED) */
+/* Smart Fitness Band Companion Hardware UI (True Slim Pill Scale vs Watch: ~23x48mm) */
 .band-stage {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
 }
 
 .band-hardware {
   position: relative;
-  width: 114px;
+  width: 96px;
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
@@ -614,31 +616,31 @@ img, svg {
 }
 
 .band-strap {
-  width: 60px;
-  height: 18px;
+  width: 48px;
+  height: 16px;
   background: linear-gradient(90deg, #5BB492 0%, #86D9B9 50%, #52A886 100%);
   box-shadow: inset 0 0 6px rgba(13, 53, 38, 0.18);
 }
 
 .band-strap.top {
-  border-radius: 12px 12px 2px 2px;
+  border-radius: 11px 11px 2px 2px;
   margin-bottom: -3px;
 }
 
 .band-strap.bottom {
-  border-radius: 2px 2px 12px 12px;
+  border-radius: 2px 2px 11px 11px;
   margin-top: -3px;
 }
 
 .band-capsule {
   position: relative;
-  width: 108px;
-  height: 214px;
-  border-radius: 48px;
-  padding: 5px;
+  width: 86px;
+  height: 170px;
+  border-radius: 39px;
+  padding: 4.5px;
   background: linear-gradient(150deg, #4B5359 0%, #171B1E 48%, #343B40 100%);
   box-shadow:
-    0 16px 28px -12px rgba(12, 32, 23, 0.44),
+    0 14px 24px -10px rgba(12, 32, 23, 0.42),
     0 0 0 1px rgba(255, 255, 255, 0.16) inset;
   z-index: 2;
 }
@@ -646,9 +648,9 @@ img, svg {
 .band-oled {
   width: 100%;
   height: 100%;
-  border-radius: 43px;
+  border-radius: 34.5px;
   background: radial-gradient(circle at 50% 26%, #132D22 0%, #060C09 85%);
-  padding: 11px 7px 10px;
+  padding: 9px 5px 8px;
   color: #FFFFFF;
   display: flex;
   flex-direction: column;
@@ -659,32 +661,32 @@ img, svg {
 }
 
 .band-oled .watch-prompt-pill {
-  font-size: 0.58rem;
-  padding: 2px 6px;
-  letter-spacing: -0.02em;
+  font-size: 0.54rem;
+  padding: 1.5px 5px;
+  letter-spacing: -0.03em;
 }
 
 .band-oled-top {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  font-size: 0.65rem;
+  gap: 4px;
+  font-size: 0.6rem;
   font-weight: 700;
   color: rgba(255, 255, 255, 0.86);
 }
 
 .band-ble-dot {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
   border-radius: 50%;
   background: #5BE0A8;
   box-shadow: 0 0 6px #5BE0A8;
 }
 
 .band-pet-ring {
-  width: 52px;
-  height: 52px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   overflow: hidden;
   border: 2px solid #6DD5AB;
@@ -702,26 +704,26 @@ img, svg {
   width: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 4px;
+  gap: 3px;
   text-align: center;
 }
 
 .band-metric-cell {
-  background: rgba(255, 255, 255, 0.07);
-  border-radius: 9px;
-  padding: 4px 2px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 7px;
+  padding: 2.5px 1px;
 }
 
 .band-metric-val {
-  font-size: 0.68rem;
+  font-size: 0.58rem;
   font-weight: 800;
   color: #FFFFFF;
-  line-height: 1.15;
+  line-height: 1.1;
 }
 
 .band-metric-lbl {
-  font-size: 0.56rem;
-  color: rgba(186, 224, 206, 0.78);
+  font-size: 0.48rem;
+  color: rgba(186, 224, 206, 0.8);
 }
 
 /* Desktop tab container vs Mobile full stacked cards */
@@ -775,12 +777,12 @@ img, svg {
   margin-top: 1px;
 }
 
-/* Showcase Keynote Wearable Duo (Watch + Smart Band side-by-side) */
+/* Showcase Keynote Wearable Duo (True Physical Scale vs 452x220 iPhone) */
 .kp-wearable-duo {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  gap: 24px;
 }
 
 .kp-band-mini {
@@ -790,30 +792,31 @@ img, svg {
 }
 
 .kp-band-mini-strap {
-  width: 50px;
+  width: 38px;
   height: 28px;
   background: linear-gradient(90deg, #6BBF9B 0%, #8BD6B6 50%, #63B693 100%);
+  box-shadow: inset 0 0 6px rgba(17, 68, 48, 0.16);
 }
 
-.kp-band-mini-strap.top { border-radius: 14px 14px 3px 3px; margin-bottom: -4px; }
-.kp-band-mini-strap.bottom { border-radius: 3px 3px 14px 14px; margin-top: -4px; }
+.kp-band-mini-strap.top { border-radius: 12px 12px 3px 3px; margin-bottom: -4px; }
+.kp-band-mini-strap.bottom { border-radius: 3px 3px 12px 12px; margin-top: -4px; }
 
 .kp-band-mini-body {
-  width: 90px;
-  height: 184px;
-  border-radius: 42px;
-  padding: 5px;
+  width: 70px;
+  height: 144px;
+  border-radius: 34px;
+  padding: 4.5px;
   background: linear-gradient(145deg, #556066 0%, #1B2023 50%, #3A4247 100%);
-  box-shadow: 0 20px 30px -14px rgba(13, 35, 26, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.16) inset;
+  box-shadow: 0 18px 26px -12px rgba(13, 35, 26, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.16) inset;
   z-index: 2;
 }
 
 .kp-band-mini-face {
   width: 100%;
   height: 100%;
-  border-radius: 37px;
+  border-radius: 29.5px;
   background: radial-gradient(circle at 50% 35%, #163026 0%, #09100D 100%);
-  padding: 10px 7px;
+  padding: 8px 4px;
   color: #FFFFFF;
   display: flex;
   flex-direction: column;
@@ -823,11 +826,11 @@ img, svg {
 }
 
 .kp-band-mini-ring {
-  width: 52px;
-  height: 52px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   overflow: hidden;
-  border: 2px solid #72D4A8;
+  border: 1.8px solid #72D4A8;
   background: #E2F2E9;
 }
 
@@ -1475,8 +1478,8 @@ img, svg {
 }
 
 .nav-item svg {
-  width: 21px;
-  height: 21px;
+  width: 24px;
+  height: 24px;
 }
 
 .nav-item.active {
@@ -2209,12 +2212,13 @@ img, svg {
 }
 
 .badge-tile.locked {
-  opacity: 0.62;
+  opacity: 0.92;
+  background: #FAFCFB;
 }
 
 .badge-icon-wrap {
-  width: 54px;
-  height: 54px;
+  width: 62px;
+  height: 62px;
   margin: 0 auto 6px;
 }
 
@@ -2240,11 +2244,34 @@ img, svg {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 13px;
+  padding: 14px 12px 12px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  text-align: center;
   gap: 10px;
+}
+
+.shop-art-tile {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 8px;
+  border-radius: 18px;
+  background: radial-gradient(circle at 35% 28%, #FFFFFF 0%, #EEF6F1 100%);
+  border: 1px solid #DFECE4;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 14px -10px rgba(20, 56, 42, 0.22);
+}
+
+.shop-art-tile img,
+.shop-art-tile svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .shop-item-name {
@@ -2255,7 +2282,8 @@ img, svg {
 }
 
 .shop-item-effect {
-  font-size: var(--text-sm);
+  font-size: 0.78rem;
+  line-height: 1.42;
   color: var(--ink-secondary);
 }
 
@@ -2670,8 +2698,8 @@ img, svg {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 28px 20px 12px;
-  min-height: 312px;
+  padding: 26px 18px 20px;
+  min-height: 454px;
   overflow: hidden;
 }
 
@@ -2707,12 +2735,13 @@ img, svg {
   white-space: nowrap;
 }
 
-/* Mini iPhone 17 Pro Portrait Frame */
+/* Uniform True-to-Life iPhone 17 Pro Portrait Frame (204 x 416 = 1 : 2.04 exact ratio) */
 .kp-phone {
   position: relative;
-  width: 214px;
+  width: 204px;
+  height: 416px;
   background: linear-gradient(150deg, #3C4249 0%, #1F2429 48%, #343A40 100%);
-  border-radius: 34px;
+  border-radius: 38px;
   padding: 6px;
   box-shadow:
     0 24px 38px -18px rgba(15, 36, 26, 0.34),
@@ -2721,13 +2750,22 @@ img, svg {
 }
 
 .kp-phone-screen {
+  height: 100%;
   background: #F6FBF8;
-  border-radius: 28px;
+  border-radius: 32px;
   overflow: hidden;
-  padding: 10px 12px 13px;
-  min-height: 266px;
+  padding: 11px 13px 8px;
   display: flex;
   flex-direction: column;
+}
+
+.kp-home-indicator {
+  width: 66px;
+  height: 3.5px;
+  border-radius: 999px;
+  background: rgba(20, 41, 33, 0.22);
+  margin: 10px auto 0;
+  flex-shrink: 0;
 }
 
 .kp-phone-screen.white-bg {
@@ -2930,19 +2968,20 @@ img, svg {
   border-radius: 999px;
 }
 
-/* Screen 4: Landscape iPhone Care Meters (PPT Slide 05) */
+/* Screen 4: Landscape iPhone Care Meters (Exact 90-deg match to Portrait iPhone: 452 x 220 = 2.05 : 1) */
 .kp-landscape-stage {
-  padding: 30px 26px 16px;
-  min-height: 300px;
+  padding: 28px 24px 20px;
+  min-height: 294px;
 }
 
 .kp-land-phone {
   position: relative;
-  width: 100%;
-  max-width: 560px;
+  width: 452px;
+  max-width: 100%;
+  height: 220px;
   background: linear-gradient(145deg, #3D434A 0%, #1C2024 50%, #31373E 100%);
-  border-radius: 34px;
-  padding: 7px;
+  border-radius: 36px;
+  padding: 6px;
   box-shadow:
     0 26px 44px -20px rgba(15, 36, 26, 0.36),
     0 0 0 1px rgba(255, 255, 255, 0.16) inset;
@@ -2950,12 +2989,12 @@ img, svg {
 
 .kp-land-screen {
   position: relative;
+  height: 100%;
   display: grid;
-  grid-template-columns: 0.92fr 1.28fr;
+  grid-template-columns: 0.88fr 1.32fr;
   background: #FFFFFF;
-  border-radius: 27px;
+  border-radius: 30px;
   overflow: hidden;
-  min-height: 224px;
 }
 
 .kp-land-pet {
@@ -2981,17 +3020,16 @@ img, svg {
 .kp-land-pet img {
   width: 100%;
   height: 100%;
-  min-height: 224px;
   object-fit: cover;
   object-position: center 42%;
 }
 
 .kp-land-panel {
-  padding: 18px 30px 16px 20px;
+  padding: 14px 26px 14px 18px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 11px;
+  gap: 9px;
 }
 
 .kp-land-head {
@@ -3002,7 +3040,7 @@ img, svg {
 }
 
 .kp-land-head strong {
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 800;
   color: var(--ink);
   letter-spacing: -0.02em;
@@ -3016,14 +3054,14 @@ img, svg {
 .kp-land-meter {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 
 .kp-land-meter-top {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  font-size: 11px;
+  font-size: 10.5px;
   font-variant-numeric: tabular-nums;
 }
 
@@ -3034,13 +3072,13 @@ img, svg {
 
 .kp-land-meter-top em {
   font-style: normal;
-  font-size: 10px;
+  font-size: 9.5px;
   color: var(--ink-muted);
-  margin-left: 6px;
+  margin-left: 5px;
 }
 
 .kp-land-track {
-  height: 7px;
+  height: 6.5px;
   border-radius: 999px;
   background: #EDF3EF;
   overflow: hidden;
@@ -3054,34 +3092,34 @@ img, svg {
 .kp-land-foot {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding-top: 6px;
+  gap: 6px;
+  padding-top: 5px;
   border-top: 1px solid #EDF3EF;
-  font-size: 10px;
+  font-size: 9.5px;
   color: var(--ink-secondary);
 }
 
 .kp-land-foot img {
-  width: 22px;
-  height: 22px;
+  width: 20px;
+  height: 20px;
   object-fit: contain;
 }
 
 .kp-land-island {
   position: absolute;
-  right: 10px;
+  right: 8px;
   top: 50%;
   transform: translateY(-50%);
-  width: 9px;
-  height: 52px;
+  width: 8px;
+  height: 48px;
   border-radius: 999px;
   background: #0D1012;
 }
 
-/* Screen 5: Mint Apple Watch Showcase (PPT Slide 07) */
+/* Screen 5: Mint Apple Watch Showcase (True Physical Scale vs 452x220 iPhone: 114x136) */
 .kp-watch-stage {
-  padding: 22px 20px 14px;
-  min-height: 300px;
+  padding: 24px 20px 18px;
+  min-height: 294px;
 }
 
 .kp-watch-assembly {
@@ -3092,61 +3130,61 @@ img, svg {
 }
 
 .kp-watch-band {
-  width: 96px;
-  height: 44px;
+  width: 66px;
+  height: 32px;
   background: linear-gradient(90deg, #6BBF9B 0%, #8BD6B6 48%, #63B693 100%);
   box-shadow: inset 0 0 8px rgba(17, 68, 48, 0.18);
 }
 
 .kp-watch-band.top {
-  border-radius: 22px 22px 4px 4px;
-  margin-bottom: -6px;
+  border-radius: 16px 16px 3px 3px;
+  margin-bottom: -5px;
 }
 
 .kp-watch-band.bottom {
-  border-radius: 4px 4px 22px 22px;
-  margin-top: -6px;
+  border-radius: 3px 3px 16px 16px;
+  margin-top: -5px;
 }
 
 .kp-watch-body {
   position: relative;
-  width: 158px;
-  height: 184px;
-  border-radius: 38px;
-  padding: 7px;
+  width: 114px;
+  height: 136px;
+  border-radius: 30px;
+  padding: 5.5px;
   background: linear-gradient(145deg, #566066 0%, #1B2023 48%, #3B4348 100%);
   box-shadow:
-    0 24px 36px -16px rgba(13, 35, 26, 0.42),
+    0 20px 30px -14px rgba(13, 35, 26, 0.42),
     0 0 0 1px rgba(255, 255, 255, 0.18) inset;
   z-index: 2;
 }
 
 .kp-watch-crown {
   position: absolute;
-  right: -7px;
-  top: 44px;
-  width: 7px;
-  height: 28px;
-  border-radius: 0 4px 4px 0;
+  right: -5.5px;
+  top: 32px;
+  width: 5.5px;
+  height: 22px;
+  border-radius: 0 3.5px 3.5px 0;
   background: linear-gradient(180deg, #5B646B, #252A2E, #5B646B);
 }
 
 .kp-watch-btn {
   position: absolute;
-  right: -5px;
-  top: 84px;
-  width: 5px;
-  height: 34px;
-  border-radius: 0 3px 3px 0;
+  right: -4px;
+  top: 62px;
+  width: 4px;
+  height: 26px;
+  border-radius: 0 2.5px 2.5px 0;
   background: #2C3236;
 }
 
 .kp-watch-face {
   width: 100%;
   height: 100%;
-  border-radius: 31px;
+  border-radius: 24.5px;
   background: radial-gradient(circle at 50% 42%, #192B24 0%, #0A110E 100%);
-  padding: 12px 12px 10px;
+  padding: 9px 8px 8px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -3159,20 +3197,20 @@ img, svg {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 9px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
 
 .kp-watch-ring {
-  width: 82px;
-  height: 82px;
+  width: 54px;
+  height: 54px;
   border-radius: 999px;
   background: #E2F2E9;
   overflow: hidden;
   display: grid;
   place-items: center;
-  box-shadow: 0 0 0 3px rgba(114, 212, 168, 0.34);
+  box-shadow: 0 0 0 2.5px rgba(114, 212, 168, 0.34);
 }
 
 .kp-watch-ring img {
@@ -3184,15 +3222,15 @@ img, svg {
 }
 
 .kp-watch-stats {
-  font-size: 10px;
+  font-size: 8.5px;
   color: #B4D7C6;
   font-variant-numeric: tabular-nums;
 }
 
-/* Screen 6: Dual Facing Tilted iPhones (PPT Slide 06) */
+/* Screen 6: Dual Facing Tilted iPhones (Same 204x416 Portrait Proportions) */
 .kp-dual-stage {
-  padding: 36px 28px 24px;
-  min-height: 340px;
+  padding: 36px 28px 28px;
+  min-height: 468px;
   gap: 28px;
 }
 
@@ -3726,8 +3764,16 @@ img, svg {
 }
 
 @media (max-width: 640px) {
+  .kp-land-phone {
+    width: 100%;
+    height: auto;
+  }
   .kp-land-screen {
     grid-template-columns: 1fr;
+    height: auto;
+  }
+  .kp-land-pet img {
+    height: 196px;
   }
   .kp-land-panel {
     padding: 16px 16px 18px;
@@ -5182,32 +5228,379 @@ function renderPetSvg(petId, opts = {}) {
   `;
 }
 
-/* 12 Bespoke Vector Badges */
+/* 13 Tactile Soft-Enamel Collectible Medals (Matching FitPal 3D Plush Art Direction) */
 function renderBadgeSvg(badge, unlocked) {
-  const c = unlocked ? badge.color : "#98ABA2";
-  const bg = unlocked ? "#FFFFFF" : "#EFF4F1";
-  const icons = {
-    "b-rookie": `<path d="M24 14L27 21L34 22L29 27L30 34L24 30.5L18 34L19 27L14 22L21 21Z" fill="${c}"/>`,
-    "b-persist": `<path d="M24 13C29 19 32 23 32 28A8 8 0 1 1 16 28C16 23 19 19 24 13Z" fill="${c}"/>`,
-    "b-vitality": `<path d="M26 12L16 26H24L22 36L32 22H24Z" fill="${c}"/>`,
-    "b-discipline": `<path d="M16 24L22 30L33 17" stroke="${c}" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`,
-    "b-allround": `<path d="M14 28L18 16L24 22L30 16L34 28Z" fill="${c}"/>`,
-    "b-hike": `<path d="M13 32L21 18L26 26L30 21L35 32Z" fill="${c}"/>`,
-    "b-yoga": `<circle cx="24" cy="17" r="4" fill="${c}"/><path d="M15 31C18 25 30 25 33 31" stroke="${c}" stroke-width="3.2" stroke-linecap="round" fill="none"/>`,
-    "b-racket": `<ellipse cx="22" cy="21" rx="7" ry="8.5" stroke="${c}" stroke-width="2.8" fill="none"/><path d="M27 27L33 34" stroke="${c}" stroke-width="3.2" stroke-linecap="round"/>`,
-    "b-rope": `<path d="M15 31C14 16 34 16 33 31" stroke="${c}" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="15" cy="31" r="2.6" fill="${c}"/><circle cx="33" cy="31" r="2.6" fill="${c}"/>`,
-    "b-recover": `<path d="M28 15A9 9 0 1 0 32 30A7 7 0 1 1 28 15Z" fill="${c}"/>`,
-    "b-social": `<path d="M24 33C24 33 14 26.5 14 20.5A5.2 5.2 0 0 1 24 18A5.2 5.2 0 0 1 34 20.5C34 26.5 24 33 24 33Z" fill="${c}"/>`,
-    "b-bond": `<circle cx="19" cy="24" r="5.5" stroke="${c}" stroke-width="2.8" fill="none"/><circle cx="29" cy="24" r="5.5" stroke="${c}" stroke-width="2.8" fill="none"/>`,
-    "b-guardian": `<path d="M24 13L33 17V25C33 31 28.5 34.5 24 36C19.5 34.5 15 31 15 25V17L24 13Z" stroke="${c}" stroke-width="2.4" fill="none"/><path d="M24 29C24 29 19 25.8 19 22.8A2.6 2.6 0 0 1 24 21.5A2.6 2.6 0 0 1 29 22.8C29 25.8 24 29 24 29Z" fill="${c}"/>`
+  const uid = nextUid("bdg");
+  const palettes = {
+    "b-rookie":     { bg1: "#E4F8EE", bg2: "#58C294", rim1: "#FCE29C", rim2: "#C88E26", fg1: "#FFFFFF", fg2: "#FFF1B8", acc: "#1B6B4F", shape: "rosette" },
+    "b-persist":    { bg1: "#FFF3D9", bg2: "#F29B38", rim1: "#FDE29B", rim2: "#C87A19", fg1: "#FFFFFF", fg2: "#FFE394", acc: "#B85312", shape: "rosette" },
+    "b-vitality":   { bg1: "#FFEAE3", bg2: "#E86F54", rim1: "#FFD6B0", rim2: "#C44F34", fg1: "#FFFFFF", fg2: "#FFE7A8", acc: "#9C341E", shape: "shield" },
+    "b-discipline": { bg1: "#DFF5EC", bg2: "#268A68", rim1: "#C6EFDC", rim2: "#165941", fg1: "#FFFFFF", fg2: "#D8FAEC", acc: "#124F3A", shape: "shield" },
+    "b-allround":   { bg1: "#EFEAFF", bg2: "#7C6AEF", rim1: "#FCE39E", rim2: "#C78E28", fg1: "#FFF3B0", fg2: "#FFFFFF", acc: "#4C3BB5", shape: "rosette" },
+    "b-hike":       { bg1: "#E4F5EE", bg2: "#4B9E7B", rim1: "#CBEAD9", rim2: "#2D6B51", fg1: "#FFFFFF", fg2: "#D4F2E3", acc: "#F4C24D", shape: "coin" },
+    "b-yoga":       { bg1: "#F4EDFF", bg2: "#9B7CE0", rim1: "#E4D4FF", rim2: "#6A4CB5", fg1: "#FFFFFF", fg2: "#EFE3FF", acc: "#F7D070", shape: "coin" },
+    "b-racket":     { bg1: "#E3F3FD", bg2: "#4399D6", rim1: "#C9E8FC", rim2: "#246DA1", fg1: "#FFFFFF", fg2: "#FFE89A", acc: "#1E5C8A", shape: "coin" },
+    "b-rope":       { bg1: "#FFF2DF", bg2: "#E59035", rim1: "#FCE0B0", rim2: "#B86614", fg1: "#FFFFFF", fg2: "#FFE3B8", acc: "#9E4E0D", shape: "coin" },
+    "b-recover":    { bg1: "#FDECF2", bg2: "#DE7296", rim1: "#FBD1E0", rim2: "#AD4468", fg1: "#FFFFFF", fg2: "#FFE6F0", acc: "#913254", shape: "coin" },
+    "b-social":     { bg1: "#FFEBE6", bg2: "#E87761", rim1: "#FFD4C9", rim2: "#BF4E39", fg1: "#FFFFFF", fg2: "#FFD7CE", acc: "#A33B27", shape: "coin" },
+    "b-bond":       { bg1: "#E3F7EF", bg2: "#39A67D", rim1: "#FCE29C", rim2: "#C88E26", fg1: "#FFFFFF", fg2: "#FFE6E0", acc: "#1E6B52", shape: "coin" },
+    "b-guardian":   { bg1: "#FFF0E6", bg2: "#E66D52", rim1: "#FDE29C", rim2: "#C47D22", fg1: "#FFFFFF", fg2: "#FFF3C4", acc: "#B83F26", shape: "shield" }
   };
+  const pal = palettes[badge.id] || palettes["b-rookie"];
+  const bg1 = unlocked ? pal.bg1 : "#F3F7F5";
+  const bg2 = unlocked ? pal.bg2 : "#CEDBD4";
+  const rim1 = unlocked ? pal.rim1 : "#E4EDE8";
+  const rim2 = unlocked ? pal.rim2 : "#AFC2B8";
+  const fg1 = unlocked ? pal.fg1 : "#FFFFFF";
+  const fg2 = unlocked ? pal.fg2 : "#E6EFEA";
+  const acc = unlocked ? pal.acc : "#7F968B";
+
+  let baseShape = "";
+  if (pal.shape === "rosette") {
+    baseShape = `
+      <path d="M22 44L17 58L25 54L30 59L32 45Z" fill="${unlocked ? pal.rim2 : "#B6C7BE"}" opacity="0.9"/>
+      <path d="M42 44L47 58L39 54L34 59L32 45Z" fill="${unlocked ? pal.bg2 : "#A7B9B0"}" opacity="0.9"/>
+      <path d="M32 4.5C35.2 4.5 37.5 6.8 40.5 7.8C43.5 8.8 46.8 8.3 49.1 10.6C51.4 12.9 50.9 16.2 51.9 19.2C52.9 22.2 55.2 24.5 55.2 27.7C55.2 30.9 52.9 33.2 51.9 36.2C50.9 39.2 51.4 42.5 49.1 44.8C46.8 47.1 43.5 46.6 40.5 47.6C37.5 48.6 35.2 50.9 32 50.9C28.8 50.9 26.5 48.6 23.5 47.6C20.5 46.6 17.2 47.1 14.9 44.8C12.6 42.5 13.1 39.2 12.1 36.2C11.1 33.2 8.8 30.9 8.8 27.7C8.8 24.5 11.1 22.2 12.1 19.2C13.1 16.2 12.6 12.9 14.9 10.6C17.2 8.3 20.5 8.8 23.5 7.8C26.5 6.8 28.8 4.5 32 4.5Z" fill="url(#${uid}_rim)"/>
+      <circle cx="32" cy="27.7" r="19.2" fill="url(#${uid}_bg)"/>
+      <circle cx="32" cy="27.7" r="16.4" fill="none" stroke="#FFFFFF" stroke-opacity="${unlocked ? "0.48" : "0.6"}" stroke-width="1.2" stroke-dasharray="2.5 2.5"/>
+      <ellipse cx="32" cy="16.5" rx="12" ry="5.5" fill="#FFFFFF" opacity="${unlocked ? "0.32" : "0.42"}"/>
+    `;
+  } else if (pal.shape === "shield") {
+    baseShape = `
+      <path d="M32 5L53 13V30.5C53 43.5 43.6 52.8 32 58C20.4 52.8 11 43.5 11 30.5V13L32 5Z" fill="url(#${uid}_rim)"/>
+      <path d="M32 9L49.2 15.6V30.2C49.2 41 41.4 48.8 32 53.3C22.6 48.8 14.8 41 14.8 30.2V15.6L32 9Z" fill="url(#${uid}_bg)"/>
+      <path d="M32 11.5L46.8 17.2V24.5C39 22 25 22 17.2 24.5V17.2L32 11.5Z" fill="#FFFFFF" opacity="${unlocked ? "0.26" : "0.35"}"/>
+    `;
+  } else {
+    baseShape = `
+      <circle cx="32" cy="32" r="25.5" fill="url(#${uid}_rim)"/>
+      <circle cx="32" cy="32" r="21.5" fill="url(#${uid}_bg)"/>
+      <circle cx="32" cy="32" r="18.6" fill="none" stroke="#FFFFFF" stroke-opacity="${unlocked ? "0.45" : "0.55"}" stroke-width="1.2"/>
+      <ellipse cx="32" cy="18.5" rx="13.5" ry="6" fill="#FFFFFF" opacity="${unlocked ? "0.3" : "0.4"}"/>
+    `;
+  }
+
+  const cyOff = pal.shape === "rosette" ? -4 : (pal.shape === "shield" ? -1 : 0);
+  const emblems = {
+    "b-rookie": `
+      <path d="M32 17.5L35.4 25.1L43.6 26L37.4 31.6L39.1 39.7L32 35.6L24.9 39.7L26.6 31.6L20.4 26L28.6 25.1L32 17.5Z" fill="${fg1}"/>
+      <circle cx="32" cy="29.5" r="3.4" fill="${acc}" opacity="0.22"/>
+      <circle cx="44" cy="19" r="2" fill="${fg2}"/>
+    `,
+    "b-persist": `
+      <path d="M32.5 16.5C38.5 22.8 42.5 27.6 42.5 33.4C42.5 39.2 37.8 43.5 32 43.5C26.2 43.5 21.5 39.2 21.5 33.4C21.5 29.2 23.8 25.4 26.8 22.5C26.7 25.4 28.2 27.2 29.8 27.6C29.4 23.2 30.6 19.4 32.5 16.5Z" fill="${fg1}"/>
+      <path d="M32 28.5C34.8 31.5 36.2 33.8 36.2 36.2C36.2 38.6 34.3 40.5 32 40.5C29.7 40.5 27.8 38.6 27.8 36.2C27.8 33.8 29.2 31.5 32 28.5Z" fill="${acc}" opacity="0.28"/>
+    `,
+    "b-vitality": `
+      <path d="M35 16L21.5 33.5H31L29 46.5L42.5 29H33L35 16Z" fill="${fg1}" stroke="${acc}" stroke-opacity="0.16" stroke-width="1.2" stroke-linejoin="round"/>
+      <circle cx="43.5" cy="21" r="2" fill="${fg2}"/>
+      <circle cx="20.5" cy="40" r="1.6" fill="${fg2}"/>
+    `,
+    "b-discipline": `
+      <rect x="21" y="21" width="22" height="21" rx="6" fill="${fg1}"/>
+      <path d="M21 26.5H43" stroke="${acc}" stroke-opacity="0.2" stroke-width="2"/>
+      <rect x="25.5" y="17.5" width="3" height="6" rx="1.5" fill="${fg2}"/>
+      <rect x="35.5" y="17.5" width="3" height="6" rx="1.5" fill="${fg2}"/>
+      <path d="M26.5 33.5L30.5 37.3L38 29.5" stroke="${acc}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    `,
+    "b-allround": `
+      <path d="M19.5 37.5L17.5 24.5L25.5 29.5L32 20L38.5 29.5L46.5 24.5L44.5 37.5H19.5Z" fill="${fg1}" stroke="${acc}" stroke-opacity="0.18" stroke-width="1.2" stroke-linejoin="round"/>
+      <rect x="19.5" y="38.5" width="25" height="3.8" rx="1.9" fill="${fg2}"/>
+      <circle cx="32" cy="18.2" r="2.2" fill="${fg1}"/>
+      <circle cx="17.5" cy="22.8" r="1.8" fill="${fg2}"/>
+      <circle cx="46.5" cy="22.8" r="1.8" fill="${fg2}"/>
+      <circle cx="32" cy="33" r="2.1" fill="${acc}" opacity="0.35"/>
+    `,
+    "b-hike": `
+      <circle cx="41.5" cy="22" r="4.2" fill="${acc}"/>
+      <path d="M16.5 41.5L27.5 23L34.5 34.5L39.5 27.5L47.5 41.5H16.5Z" fill="${fg1}" stroke-linejoin="round"/>
+      <path d="M27.5 23L24 29L27.5 27.6L30.8 29L27.5 23Z" fill="${acc}" opacity="0.25"/>
+      <path d="M39.5 27.5L36.8 31.3L39.5 30.3L42 31.3L39.5 27.5Z" fill="${acc}" opacity="0.25"/>
+    `,
+    "b-yoga": `
+      <path d="M32 18.5C35.8 23.5 36.8 29.5 32 36.5C27.2 29.5 28.2 23.5 32 18.5Z" fill="${fg1}"/>
+      <path d="M32 36.5C24.5 34.5 20 29.5 19 23.5C24.5 24.5 29.5 28.5 32 36.5Z" fill="${fg2}" opacity="0.92"/>
+      <path d="M32 36.5C39.5 34.5 44 29.5 45 23.5C39.5 24.5 34.5 28.5 32 36.5Z" fill="${fg2}" opacity="0.92"/>
+      <path d="M21 39.5C25.5 37.5 38.5 37.5 43 39.5" stroke="${fg1}" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="32" cy="14.8" r="2.2" fill="${acc}"/>
+    `,
+    "b-racket": `
+      <g transform="rotate(-38 29 29)">
+        <ellipse cx="29" cy="24" rx="7.5" ry="9.5" fill="${fg1}" fill-opacity="0.24" stroke="${fg1}" stroke-width="2.4"/>
+        <path d="M25 19V29M29 15.5V32.5M33 19V29M22.5 22H35.5M22.5 26H35.5" stroke="${fg1}" stroke-opacity="0.65" stroke-width="1.1"/>
+        <path d="M29 33.5V43.5" stroke="${fg1}" stroke-width="2.8" stroke-linecap="round"/>
+      </g>
+      <path d="M40.5 19.5L45.5 24.5L39 27.5L37.5 26L40.5 19.5Z" fill="${fg2}"/>
+      <circle cx="37.2" cy="27.8" r="2.8" fill="${fg1}"/>
+    `,
+    "b-rope": `
+      <path d="M20 38C18 19.5 46 19.5 44 38" stroke="${fg1}" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+      <rect x="17" y="35.5" width="5.5" height="9.5" rx="2.7" transform="rotate(-14 19.7 40)" fill="${fg2}"/>
+      <rect x="41.5" y="35.5" width="5.5" height="9.5" rx="2.7" transform="rotate(14 44.2 40)" fill="${fg2}"/>
+      <path d="M32 29L33.6 32.5L37 33.8L33.6 35.1L32 38.6L30.4 35.1L27 33.8L30.4 32.5L32 29Z" fill="${fg1}"/>
+    `,
+    "b-recover": `
+      <path d="M35.5 19.5C28.8 20.5 24 26.2 24.8 33C25.6 39.6 31.6 44 38.2 43.2C40.4 42.9 42.3 42 43.8 40.7C37.8 41.3 32.4 37 31.7 31.2C31.1 26.4 32.9 22.1 35.5 19.5Z" fill="${fg1}"/>
+      <path d="M40 21.5L41.2 24.2L44 25.2L41.2 26.2L40 28.9L38.8 26.2L36 25.2L38.8 24.2L40 21.5Z" fill="${fg2}"/>
+      <circle cx="44.5" cy="31.5" r="1.6" fill="${fg2}"/>
+    `,
+    "b-social": `
+      <path d="M27.5 41.5C27.5 41.5 17 34.8 17 28C17 24.2 20 21.5 23.4 21.5C25.5 21.5 27.1 22.6 27.5 24.1C27.9 22.6 29.5 21.5 31.6 21.5C35 21.5 38 24.2 38 28C38 34.8 27.5 41.5 27.5 41.5Z" fill="${fg1}"/>
+      <path d="M37.5 39C37.5 39 30 34.2 30 29.4C30 26.7 32.1 24.8 34.6 24.8C36 24.8 37.1 25.6 37.5 26.7C37.9 25.6 39 24.8 40.4 24.8C42.9 24.8 45 26.7 45 29.4C45 34.2 37.5 39 37.5 39Z" fill="${fg2}" opacity="0.92"/>
+    `,
+    "b-bond": `
+      <circle cx="24" cy="25" r="3.1" fill="${fg1}"/>
+      <circle cx="32" cy="22" r="3.3" fill="${fg1}"/>
+      <circle cx="40" cy="25" r="3.1" fill="${fg1}"/>
+      <path d="M32 28.5C36.8 28.5 40.5 32.4 39.8 36.8C39.2 40.2 36 41.5 32 41.5C28 41.5 24.8 40.2 24.2 36.8C23.5 32.4 27.2 28.5 32 28.5Z" fill="${fg1}"/>
+      <path d="M32 38.2C32 38.2 28.4 35.8 28.4 33.7C28.4 32.5 29.4 31.6 30.6 31.6C31.3 31.6 31.8 32 32 32.6C32.2 32 32.7 31.6 33.4 31.6C34.6 31.6 35.6 32.5 35.6 33.7C35.6 35.8 32 38.2 32 38.2Z" fill="${acc}" opacity="0.45"/>
+    `,
+    "b-guardian": `
+      <circle cx="24.5" cy="24.5" r="2.7" fill="${fg2}"/>
+      <circle cx="32" cy="21.5" r="2.9" fill="${fg2}"/>
+      <circle cx="39.5" cy="24.5" r="2.7" fill="${fg2}"/>
+      <path d="M32 42.5C32 42.5 22.5 36.8 22.5 31.2C22.5 28.2 24.9 26 27.8 26C29.6 26 31.2 27 32 28.4C32.8 27 34.4 26 36.2 26C39.1 26 41.5 28.2 41.5 31.2C41.5 36.8 32 42.5 32 42.5Z" fill="${fg1}"/>
+      <circle cx="32" cy="14.5" r="1.7" fill="${fg2}"/>
+    `
+  };
+
   return `
-    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
-      <polygon points="24,3 42,13.5 42,34.5 24,45 6,34.5 6,13.5" fill="${bg}" stroke="${c}" stroke-width="2.6" stroke-linejoin="round"/>
-      <polygon points="24,7.5 38,15.5 38,32.5 24,40.5 10,32.5 10,15.5" fill="${c}" opacity="${unlocked ? 0.14 : 0.08}"/>
-      ${icons[badge.id] || icons["b-rookie"]}
+    <svg viewBox="0 0 64 64" fill="none" aria-hidden="true" style="filter:${unlocked ? "drop-shadow(0 6px 10px rgba(20,56,42,0.16))" : "drop-shadow(0 3px 5px rgba(20,56,42,0.08))"}">
+      <defs>
+        <linearGradient id="${uid}_bg" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="${bg1}"/>
+          <stop offset="100%" stop-color="${bg2}"/>
+        </linearGradient>
+        <linearGradient id="${uid}_rim" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="${rim1}"/>
+          <stop offset="100%" stop-color="${rim2}"/>
+        </linearGradient>
+      </defs>
+      ${baseShape}
+      <g transform="translate(0 ${cyOff})">${emblems[badge.id] || emblems["b-rookie"]}</g>
     </svg>
   `;
+}
+
+/* Soft-3D Tactile Artwork for ALL 16 Plush Shop Items (Real 3D WebP props + Bespoke Illustrated Vector Art) */
+function renderShopItemArt(item) {
+  const assets = typeof PLUSH_ASSETS !== "undefined" ? PLUSH_ASSETS : {};
+  // Use distinct real 3D plush photos for the 4 PPT prop items (keep Basic Meal distinct with its own bowl art!)
+  if (item.id !== "food-basic" && item.propKey && assets[item.propKey]) {
+    return `
+      <div class="shop-art-tile">
+        <img src="${assets[item.propKey]}" alt="${item.name}" draggable="false"/>
+      </div>
+    `;
+  }
+  const uid = nextUid("shp");
+  const artMap = {
+    "food-basic": `
+      <defs>
+        <linearGradient id="${uid}_b" x1="10" y1="28" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#87DCBA"/><stop offset="100%" stop-color="#2E8B6B"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="32" cy="51" rx="20" ry="4" fill="#1E6B52" opacity="0.12"/>
+      <circle cx="24" cy="27" r="5" fill="#D98B3A"/><circle cx="32" cy="24" r="5.5" fill="#E8A44F"/><circle cx="40" cy="27" r="5" fill="#C97B2E"/>
+      <circle cx="28" cy="29" r="4.5" fill="#F2B863"/><circle cx="36" cy="29" r="4.5" fill="#DF9240"/>
+      <path d="M12 31C12 29.3 13.3 28 15 28H49C50.7 28 52 29.3 52 31L48.5 46.5C47.9 49.1 45.6 51 43 51H21C18.4 51 16.1 49.1 15.5 46.5L12 31Z" fill="url(#${uid}_b)"/>
+      <path d="M15 31H49" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="28" cy="39" r="2" fill="#FFFFFF"/><circle cx="32" cy="37.2" r="2.1" fill="#FFFFFF"/><circle cx="36" cy="39" r="2" fill="#FFFFFF"/>
+      <path d="M32 40.5C34.2 40.5 35.8 42.2 35.4 44.2C35.1 45.6 33.7 46.2 32 46.2C30.3 46.2 28.9 45.6 28.6 44.2C28.2 42.2 29.8 40.5 32 40.5Z" fill="#FFFFFF"/>
+    `,
+    "acc-headband": `
+      <defs>
+        <linearGradient id="${uid}_h" x1="8" y1="20" x2="56" y2="44" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#A7E8CC"/><stop offset="100%" stop-color="#359A77"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="32" cy="49" rx="20" ry="4" fill="#1E6B52" opacity="0.12"/>
+      <path d="M10 31C10 21 54 21 54 31V37C54 45 10 45 10 37V31Z" fill="url(#${uid}_h)"/>
+      <path d="M10 32C18 36.5 46 36.5 54 32" stroke="#FFFFFF" stroke-width="4.2" stroke-opacity="0.9"/>
+      <path d="M10 32C18 36.5 46 36.5 54 32" stroke="#1E6B52" stroke-width="1.3" stroke-dasharray="3 3" stroke-opacity="0.35"/>
+      <path d="M32 25.5L33.9 29.8L38.6 30.3L35 33.4L36 38L32 35.6L28 38L29 33.4L25.4 30.3L30.1 29.8L32 25.5Z" fill="#F8C646" stroke="#C98A1C" stroke-width="1"/>
+    `,
+    "acc-racket": `
+      <defs>
+        <linearGradient id="${uid}_r" x1="12" y1="10" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#7ADAB5"/><stop offset="100%" stop-color="#1E6B52"/>
+        </linearGradient>
+      </defs>
+      <g transform="rotate(-32 30 32)">
+        <ellipse cx="29" cy="23" rx="12" ry="15" fill="#E9F8F1" stroke="url(#${uid}_r)" stroke-width="4"/>
+        <path d="M23 11.5V34.5M29 8.5V37.5M35 11.5V34.5M18 18H40M17.5 23H40.5M18 28H40" stroke="#4CA686" stroke-opacity="0.45" stroke-width="1.2"/>
+        <rect x="26.8" y="37" width="4.4" height="16" rx="2.2" fill="url(#${uid}_r)"/>
+        <rect x="26" y="45.5" width="6" height="8" rx="2.5" fill="#F4C24D"/>
+      </g>
+      <path d="M44 16L51 22L43 26.5L40.5 24L44 16Z" fill="#FFFFFF" stroke="#BBD4C7" stroke-width="1.2"/>
+      <circle cx="40.5" cy="26.8" r="3.6" fill="#F4C24D"/>
+    `,
+    "acc-goggles": `
+      <defs>
+        <linearGradient id="${uid}_g" x1="10" y1="20" x2="54" y2="44" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#9BE2FF"/><stop offset="100%" stop-color="#3C8ED1"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="32" cy="49" rx="20" ry="3.8" fill="#2A6D9E" opacity="0.12"/>
+      <rect x="7" y="25" width="50" height="14" rx="7" fill="#328E6E"/>
+      <rect x="11" y="21" width="19" height="21" rx="8.5" fill="url(#${uid}_g)" stroke="#FFFFFF" stroke-width="2.6"/>
+      <rect x="34" y="21" width="19" height="21" rx="8.5" fill="url(#${uid}_g)" stroke="#FFFFFF" stroke-width="2.6"/>
+      <path d="M15.5 27.5L22.5 23.5M38.5 27.5L45.5 23.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+      <rect x="29.5" y="29" width="5" height="4.5" rx="2" fill="#FFFFFF"/>
+    `,
+    "acc-scarf": `
+      <defs>
+        <linearGradient id="${uid}_s" x1="12" y1="16" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#9EE6C8"/><stop offset="100%" stop-color="#2D8B6A"/>
+        </linearGradient>
+      </defs>
+      <path d="M14 23C14 19 22 17 32 17C42 17 50 19 50 23V31C50 35 42 37 32 37C22 37 14 35 14 31V23Z" fill="url(#${uid}_s)"/>
+      <path d="M35 31H47V49C47 50.8 45.5 52 43.8 52H38.2C36.5 52 35 50.8 35 49V31Z" fill="#237659"/>
+      <path d="M17 26.5C24 29 40 29 47 26.5" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M37 52V55.5M41 52V56M45 52V55.5" stroke="#85D8B6" stroke-width="2" stroke-linecap="round"/>
+      <path d="M41 39L42.2 41.6L45 42L42.8 43.8L43.4 46.5L41 45L38.6 46.5L39.2 43.8L37 42L39.8 41.6L41 39Z" fill="#FCE08B"/>
+    `,
+    "bg-forest": `
+      <defs>
+        <linearGradient id="${uid}_f" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#DDF6E8"/><stop offset="100%" stop-color="#9CD7B8"/>
+        </linearGradient>
+      </defs>
+      <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#${uid}_f)"/>
+      <circle cx="46" cy="18" r="6" fill="#FFE082"/>
+      <path d="M4 46Q22 38 36 44T60 44V60H4Z" fill="#4BA37D"/>
+      <path d="M22 22L31 44H13L22 22Z" fill="#2B7D5D"/>
+      <path d="M39 27L47 45H31L39 27Z" fill="#1F664B"/>
+      <rect x="20.5" y="43" width="3" height="6" fill="#7D5A3B"/>
+    `,
+    "bg-court": `
+      <defs>
+        <linearGradient id="${uid}_c" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#D8F0FE"/><stop offset="60%" stop-color="#ECF8FF"/><stop offset="60%" stop-color="#52B58F"/><stop offset="100%" stop-color="#2D8A68"/>
+        </linearGradient>
+      </defs>
+      <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#${uid}_c)"/>
+      <circle cx="18" cy="17" r="5" fill="#FFE082"/>
+      <path d="M12 42H52M18 38L10 56M46 38L54 56M32 38V56" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="1.6"/>
+      <path d="M10 34H54" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3 2"/>
+    `,
+    "bg-garden": `
+      <defs>
+        <linearGradient id="${uid}_gd" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#F2EAFF"/><stop offset="100%" stop-color="#D7F2E4"/>
+        </linearGradient>
+      </defs>
+      <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#${uid}_gd)"/>
+      <path d="M4 46Q32 38 60 46V60H4Z" fill="#7ACBA4"/>
+      <path d="M19 32L32 20L45 32V47H19V32Z" fill="#FFFDF8" stroke="#D9A875" stroke-width="2"/>
+      <path d="M16 33L32 18L48 33" stroke="#E07B5F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M27 47V37C27 34.2 29.2 32 32 32C34.8 32 37 34.2 37 37V47Z" fill="#7B6CF6" opacity="0.72"/>
+      <circle cx="15" cy="48" r="2.8" fill="#F5A3B8"/><circle cx="49" cy="47" r="2.8" fill="#F8CA57"/>
+    `,
+    "fx-stars": `
+      <rect x="4" y="4" width="56" height="56" rx="14" fill="#173D2F"/>
+      <path d="M32 13L35.2 25.8L48 29L35.2 32.2L32 45L28.8 32.2L16 29L28.8 25.8L32 13Z" fill="#FFE07D"/>
+      <path d="M47 13L48.3 17.7L53 19L48.3 20.3L47 25L45.7 20.3L41 19L45.7 17.7L47 13Z" fill="#82E3BA"/>
+      <circle cx="18" cy="45" r="2.6" fill="#C2B5FF"/><circle cx="46" cy="46" r="2" fill="#FFE07D"/>
+    `,
+    "fx-sakura": `
+      <rect x="4" y="4" width="56" height="56" rx="14" fill="#FFF0F5"/>
+      <path d="M24 22C28 16 35 18 33 25C30 29 22 28 24 22Z" fill="#F69BB4"/>
+      <path d="M40 28C46 25 50 32 44 36C39 38 35 32 40 28Z" fill="#F8B5C8"/>
+      <path d="M18 38C24 35 28 42 23 47C18 49 14 43 18 38Z" fill="#F38AA8"/>
+      <path d="M35 43C40 41 44 47 39 50C35 51 32 46 35 43Z" fill="#F9C5D4"/>
+      <circle cx="45" cy="17" r="2.2" fill="#F69BB4"/><circle cx="18" cy="18" r="1.8" fill="#F9C5D4"/>
+    `,
+    "frame-gold": `
+      <defs>
+        <linearGradient id="${uid}_fg" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFF0A8"/><stop offset="50%" stop-color="#E5A935"/><stop offset="100%" stop-color="#B87714"/>
+        </linearGradient>
+      </defs>
+      <circle cx="32" cy="34" r="21" fill="#FDF8EC" stroke="url(#${uid}_fg)" stroke-width="5.5"/>
+      <circle cx="32" cy="34" r="16" fill="none" stroke="#F6D578" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+      <path d="M32 7L34.4 12.2L40 12.9L35.8 16.7L36.9 22.2L32 19.4L27.1 22.2L28.2 16.7L24 12.9L29.6 12.2L32 7Z" fill="url(#${uid}_fg)" stroke="#FFFFFF" stroke-width="1.2"/>
+    `,
+    "frame-violet": `
+      <defs>
+        <linearGradient id="${uid}_fv" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#C6B8FF"/><stop offset="55%" stop-color="#7B6CF6"/><stop offset="100%" stop-color="#4FB6D6"/>
+        </linearGradient>
+      </defs>
+      <circle cx="32" cy="33" r="21" fill="#F4F1FE" stroke="url(#${uid}_fv)" stroke-width="5.5"/>
+      <circle cx="32" cy="33" r="15.8" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+      <circle cx="47" cy="18" r="3.2" fill="#7B6CF6" stroke="#FFFFFF" stroke-width="1.4"/>
+      <circle cx="16" cy="46" r="2.6" fill="#53C4A8" stroke="#FFFFFF" stroke-width="1.2"/>
+    `
+  };
+
+  return `
+    <div class="shop-art-tile">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">${artMap[item.id] || artMap["food-basic"]}</svg>
+    </div>
+  `;
+}
+
+/* Bespoke FitPal Duotone Soft-Dimensional Bottom Nav Icons */
+function renderNavIcon(id, active) {
+  const fillSoft = active ? "#BCE7D4" : "#DDE8E2";
+  const strokeMain = active ? "#1B684E" : "#617A70";
+  const accentPop = active ? "#F0A830" : "#8FA69C";
+  const heartPop = active ? "#E87158" : "#8FA69C";
+
+  if (id === "home") {
+    return `
+      <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <circle cx="8.2" cy="10.2" r="2.7" fill="${fillSoft}" stroke="${strokeMain}" stroke-width="1.7"/>
+        <circle cx="14" cy="7.6" r="2.9" fill="${fillSoft}" stroke="${strokeMain}" stroke-width="1.7"/>
+        <circle cx="19.8" cy="10.2" r="2.7" fill="${fillSoft}" stroke="${strokeMain}" stroke-width="1.7"/>
+        <path d="M14 13.4C18.2 13.4 21.4 16.5 20.8 20.2C20.2 23.1 17.5 24 14 24C10.5 24 7.8 23.1 7.2 20.2C6.6 16.5 9.8 13.4 14 13.4Z" fill="${fillSoft}" stroke="${strokeMain}" stroke-width="1.8"/>
+        <path d="M14 21.4C14 21.4 11.1 19.5 11.1 17.9C11.1 17 11.9 16.3 12.8 16.3C13.4 16.3 13.8 16.6 14 17.1C14.2 16.6 14.6 16.3 15.2 16.3C16.1 16.3 16.9 17 16.9 17.9C16.9 19.5 14 21.4 14 21.4Z" fill="${heartPop}"/>
+      </svg>
+    `;
+  }
+  if (id === "move") {
+    return `
+      <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <circle cx="14" cy="14" r="10.2" fill="${fillSoft}" opacity="${active ? "0.75" : "0.45"}"/>
+        <path d="M15.8 4.8L7.6 15.2H13.5L12.2 23.2L20.4 12.8H14.5L15.8 4.8Z" fill="${active ? "#FFF4CF" : "#FFFFFF"}" stroke="${strokeMain}" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="21.5" cy="7.5" r="1.8" fill="${accentPop}"/>
+      </svg>
+    `;
+  }
+  if (id === "explore") {
+    return `
+      <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M10 17.5L8.2 24.5L14 22L19.8 24.5L18 17.5" fill="${fillSoft}" stroke="${strokeMain}" stroke-width="1.7" stroke-linejoin="round"/>
+        <circle cx="14" cy="11.5" r="7.5" fill="${active ? "#DDF5EA" : "#EDF3F0"}" stroke="${strokeMain}" stroke-width="1.8"/>
+        <path d="M14 7.5L15.2 10.1L18 10.5L15.9 12.4L16.4 15.2L14 13.9L11.6 15.2L12.1 12.4L10 10.5L12.8 10.1L14 7.5Z" fill="${accentPop}"/>
+      </svg>
+    `;
+  }
+  return `
+    <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="3.7" fill="${fillSoft}" stroke="${strokeMain}" stroke-width="1.8"/>
+      <path d="M4.5 22C4.8 18.2 7.4 16.2 10.5 16.2C13.6 16.2 16.2 18.2 16.5 22" fill="${fillSoft}" stroke="${strokeMain}" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="19" cy="11.5" r="3" fill="${active ? "#FDE7DF" : "#EAF1ED"}" stroke="${strokeMain}" stroke-width="1.6"/>
+      <path d="M17.2 17C19.6 17 22.3 18.4 23.2 21.5" stroke="${strokeMain}" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M15.4 6.2C15.4 6.2 13.7 5.1 13.7 4.1C13.7 3.5 14.2 3.1 14.7 3.1C15.1 3.1 15.3 3.3 15.4 3.6C15.5 3.3 15.7 3.1 16.1 3.1C16.6 3.1 17.1 3.5 17.1 4.1C17.1 5.1 15.4 6.2 15.4 6.2Z" fill="${heartPop}"/>
+    </svg>
+  `;
+}
+
+/* Home Pet Care Mini Duotone Icons */
+function renderCareIcon(kind) {
+  if (kind === "meal") {
+    return `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13H20L18.4 19C18 20.2 16.9 21 15.6 21H8.4C7.1 21 6 20.2 5.6 19L4 13Z" fill="#CBEFE0" stroke="#1E6B52" stroke-width="1.7" stroke-linejoin="round"/><circle cx="9.5" cy="10" r="2.2" fill="#F2B857"/><circle cx="14.5" cy="10" r="2.2" fill="#E3953D"/><circle cx="12" cy="8.2" r="2.2" fill="#F7CC78"/></svg>`;
+  }
+  if (kind === "bath") {
+    return `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10" cy="14" r="5.5" fill="#D4EEFC" stroke="#3B8AC4" stroke-width="1.6"/><circle cx="16.5" cy="9.5" r="3.5" fill="#E8F6FE" stroke="#3B8AC4" stroke-width="1.5"/><circle cx="17" cy="17" r="2" fill="#BCE3FA" stroke="#3B8AC4" stroke-width="1.3"/><path d="M7.8 12.2C8.4 11.4 9.2 11 10.2 11" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+  }
+  if (kind === "play") {
+    return `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="7.5" fill="#FCE7DF" stroke="#D96B4E" stroke-width="1.7"/><path d="M6.8 7.5C9.5 10 9.5 14 6.8 16.5M17.2 7.5C14.5 10 14.5 14 17.2 16.5" stroke="#D96B4E" stroke-width="1.5" stroke-linecap="round"/></svg>`;
+  }
+  return `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 11.5C4.5 7.6 7.9 4.5 12 4.5C16.1 4.5 19.5 7.6 19.5 11.5C19.5 15.4 16.1 18.5 12 18.5C10.8 18.5 9.6 18.2 8.6 17.7L5 19L6.1 15.8C5.1 14.6 4.5 13.1 4.5 11.5Z" fill="#E7E2FD" stroke="#6D5CE6" stroke-width="1.7" stroke-linejoin="round"/><circle cx="9.2" cy="11.5" r="1.1" fill="#6D5CE6"/><circle cx="12" cy="11.5" r="1.1" fill="#6D5CE6"/><circle cx="14.8" cy="11.5" r="1.1" fill="#6D5CE6"/></svg>`;
 }
 
 /* 6-Dimension Sports Ability Radar Chart */
@@ -7556,16 +7949,16 @@ const app = {
 
   renderBottomNav() {
     const items = [
-      { id: "home", label: L("伙伴", "Home"), icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4.5 4.5 0 0 1 7-3.7A4.5 4.5 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>` },
-      { id: "move", label: L("运动", "Move"), icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>` },
-      { id: "explore", label: L("奖励", "Explore"), icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>` },
-      { id: "connect", label: L("搭子", "Connect"), icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>` }
+      { id: "home", label: L("伙伴", "Home") },
+      { id: "move", label: L("运动", "Move") },
+      { id: "explore", label: L("奖励", "Explore") },
+      { id: "connect", label: L("搭子", "Connect") }
     ];
     return `
       <nav class="bottom-nav" aria-label="${L("主导航", "Main Navigation")}">
         ${items.map((it) => `
           <button class="nav-item ${this.route === it.id ? "active" : ""}" onclick="app.go('${it.id}')">
-            ${it.icon}
+            ${renderNavIcon(it.id, this.route === it.id)}
             <span>${it.label}</span>
           </button>
         `).join("")}
@@ -7951,18 +8344,22 @@ const app = {
 
         <div class="care-actions">
           <button class="care-btn" onclick="app.claimFreeMeal()">
+            ${renderCareIcon("meal")}
             <span>${L("保障餐", "Meal")}</span>
             <span class="care-btn-sub">${s.freeMealClaimed ? L("今日已领", "Claimed") : L("免费 +30", "Free +30")}</span>
           </button>
           <button class="care-btn" onclick="app.triggerBubbleBath(false)">
+            ${renderCareIcon("bath")}
             <span>${L("泡泡浴", "Bath")}</span>
             <span class="care-btn-sub">${L("整洁 +25", "Clean +25")}</span>
           </button>
           <button class="care-btn" onclick="app.triggerRopePlay(false)">
+            ${renderCareIcon("play")}
             <span>${L("玩绳结", "Play")}</span>
             <span class="care-btn-sub">${L("心情 +20", "Mood +20")}</span>
           </button>
           <button class="care-btn" onclick="app.modal={type:'chat'};app.render()">
+            ${renderCareIcon("chat")}
             <span>${L("AI 聊天", "AI Chat")}</span>
             <span class="care-btn-sub">${s.spti}</span>
           </button>
@@ -8333,19 +8730,21 @@ const app = {
               (it.slot === "frame" && s.equipped.frame === it.frameKey) ||
               (it.slot && s.equipped[it.slot] === it.id);
             const btnText = it.consumable
-              ? L(`${it.price} 金币投喂`, `Use (${it.price} Coins)`)
+              ? (it.isBath
+                ? L(`${it.price} 金币洗澡`, `Bath (${it.price})`)
+                : it.isToy
+                ? L(`${it.price} 金币玩耍`, `Play (${it.price})`)
+                : L(`${it.price} 金币投喂`, `Feed (${it.price})`))
               : isEquipped
-              ? L("已装备（卸下）", "Equipped (Remove)")
+              ? L("已装备（卸下）", "Equipped")
               : owned
               ? L("立即穿戴", "Equip Now")
               : L(`${it.price} 金币兑换`, `Redeem (${it.price})`);
             return `
               <div class="shop-item">
                 <div>
-                  <div class="shop-thumb-row">
-                    ${it.propKey && PLUSH_ASSETS[it.propKey] ? `<img class="shop-prop-img" src="${PLUSH_ASSETS[it.propKey]}" alt="${it.name}"/>` : ""}
-                    <h3 class="shop-item-name" style="margin:0">${it.name}</h3>
-                  </div>
+                  ${renderShopItemArt(it)}
+                  <h3 class="shop-item-name">${it.name}</h3>
                   <div class="shop-item-effect">${it.effect}</div>
                 </div>
                 <button class="${isEquipped ? "btn-secondary" : "btn-soft"}" style="width:100%" onclick="app.buyOrEquipShopItem('${it.id}')">${btnText}</button>
@@ -8900,7 +9299,12 @@ const app = {
                             <span>${L("毛绒分身", "Plush Twin")}</span>
                           </div>
                         </div>
+                        <div style="background:#F2F7F4;border-radius:12px;padding:8px 9px;font-size:9px;color:var(--ink-secondary);line-height:1.5;margin-bottom:10px">
+                          <div style="font-weight:700;color:var(--ink);margin-bottom:2px">${L("AI 特征已提取", "AI Traits Matched")}</div>
+                          <div>${L("金棕披毛 · 对称眉心流星纹 · 治愈微笑", "Golden coat · White blaze · Bright smile")}</div>
+                        </div>
                         <div class="kp-cta-bar">${L("生成 3D 羊毛毡分身", "Generate 3D Plush Twin")}</div>
+                        <span class="kp-home-indicator" aria-hidden="true"></span>
                       </div>
                     </div>
                   </div>
@@ -8922,18 +9326,19 @@ const app = {
                           <span class="kp-island"></span>
                           <span>5G</span>
                         </div>
-                        <div class="kp-walk-check">
+                        <div class="kp-walk-check" style="margin-top:16px">
                           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
                         </div>
                         <div style="text-align:center;font-size:12px;font-weight:700;color:var(--ink)">${L("快走完成", "Walk Complete")}</div>
-                        <div class="kp-walk-time">10:00</div>
-                        <div style="text-align:center;font-size:9px;color:var(--ink-muted);margin-top:2px">${L("手表 / 手环同步时长", "Synced via Watch / Band")}</div>
-                        <div class="kp-meal-card">
+                        <div class="kp-walk-time" style="margin-top:2px">10:00</div>
+                        <div style="text-align:center;font-size:9px;color:var(--ink-muted);margin-top:3px">${L("手表 / 手环同步 · +1,260 步", "Watch / Band · +1,260 steps")}</div>
+                        <div class="kp-meal-card" style="margin-top:18px">
                           <img src="${PLUSH_ASSETS.prop_snack}" alt="${L("基础餐骨头饼干", "Basic Meal")}"/>
                           <div style="font-size:11px;font-weight:800;color:var(--ink)">${L("基础餐 × 1", "Basic Meal × 1")}</div>
-                          <div style="font-size:9px;color:var(--ink-muted)">${L("今天的饮食集满了", "Today's meal unlocked!")}</div>
+                          <div style="font-size:9px;color:var(--ink-muted);margin-top:2px">${L("今天的饮食集满了 · +15 积分", "Dinner earned · +15 Coins")}</div>
                         </div>
                         <div class="kp-cta-bar">${L(`喂给 ${pet.shortName}`, `Feed ${pet.shortName}`)}</div>
+                        <span class="kp-home-indicator" aria-hidden="true"></span>
                       </div>
                     </div>
                   </div>
@@ -8964,7 +9369,7 @@ const app = {
                             <span class="kp-phone-title">${L("积分商城", "Plush Shop")}</span>
                             <span style="font-size:11px;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums">${L("55 积分", "55 Coins")}</span>
                           </div>
-                          <div class="kp-shop-list">
+                          <div class="kp-shop-list" style="margin-top:12px;gap:8px">
                             <div class="kp-shop-row">
                               <img src="${PLUSH_ASSETS.prop_hoodie}" alt=""/>
                               <div>
@@ -8998,6 +9403,8 @@ const app = {
                               <span class="kp-shop-pill">${L("兑换", "Get")}</span>
                             </div>
                           </div>
+                          <div style="margin-top:auto;background:#F2F7F4;border-radius:11px;padding:7px 8px;text-align:center;font-size:9px;color:var(--accent);font-weight:700">${L("全部道具靠真实运动兑换 · 零氪金", "100% earned via real movement")}</div>
+                          <span class="kp-home-indicator" aria-hidden="true"></span>
                         </div>
                       </div>
                     </div>
@@ -9083,7 +9490,7 @@ const app = {
                               <img src="${pet.src}" alt="${pet.displayName}"/>
                             </div>
                             <div style="text-align:center">
-                              <div class="watch-prompt-pill active" style="margin-bottom:3px">${L("一起运动吧！", "Let's move!")}</div>
+                              <div class="watch-prompt-pill active" style="font-size:8px;padding:1.5px 6px;margin-bottom:2px">${L("一起运动吧！", "Let's move!")}</div>
                               <div class="kp-watch-stats">${pet.shortName} · ♥ ${this.watchBpm}</div>
                             </div>
                           </div>
@@ -9095,10 +9502,10 @@ const app = {
                         <div class="kp-band-mini-strap top"></div>
                         <div class="kp-band-mini-body">
                           <div class="kp-band-mini-face">
-                            <span style="font-size:9px;font-weight:700;color:#77D5AC">BAND</span>
+                            <span style="font-size:8px;font-weight:700;color:#77D5AC">BAND</span>
                             <div class="kp-band-mini-ring"><img src="${pet.src}" alt="${pet.displayName}"/></div>
-                            <div style="font-size:9px;font-weight:800;color:#9FF0CC">${L("一起运动吧", "Let's move")}</div>
-                            <div class="num" style="font-size:9px;color:#CFE9DC;line-height:1.35">
+                            <div style="font-size:8px;font-weight:800;color:#9FF0CC;letter-spacing:-0.02em">${L("一起运动吧", "Let's move")}</div>
+                            <div class="num" style="font-size:8px;color:#CFE9DC;line-height:1.3">
                               ♥ ${w.bandBpm}<br/>${w.distanceKm.toFixed(1)} km
                             </div>
                           </div>
@@ -9127,13 +9534,14 @@ const app = {
                         <span>5G</span>
                       </div>
                       <div class="kp-phone-title">${L("运动搭子", "Workout Buddy")}</div>
-                      <div class="kp-buddy-hero">
+                      <div class="kp-buddy-hero" style="margin:14px 0 12px;padding:16px 8px">
                         <img src="${PLUSH_ASSETS.bobo}" alt="Bobo"/>
                       </div>
                       <div style="font-size:12px;font-weight:800;color:var(--ink)">${L("小禾 · 蓝莓兔 Bobo", "Xiaohe · Bobo")}</div>
-                      <div style="font-size:9px;color:var(--accent);font-weight:700;margin:2px 0 6px">${L("ENFP · 羽毛球中级 · 同校区", "ENFP · Badminton · Campus")}</div>
-                      <div style="font-size:9px;color:var(--ink-secondary);line-height:1.45;margin-bottom:8px">${L("同校区且偏爱轻松氛围，周六约 30 分钟双打刚刚好。", "Same campus & fun vibe -- ideal for a 30-min Saturday rally.")}</div>
+                      <div style="font-size:9.5px;color:var(--accent);font-weight:700;margin:3px 0 8px">${L("ENFP · 羽毛球中级 · 同校区", "ENFP · Badminton · Campus")}</div>
+                      <div style="background:#F2F7F4;border-radius:11px;padding:8px 9px;font-size:9px;color:var(--ink-secondary);line-height:1.5;margin-bottom:10px">${L("同校区且偏爱轻松氛围，周六约 30 分钟双打刚刚好。", "Same campus & fun vibe -- ideal for a 30-min Saturday rally.")}</div>
                       <div class="kp-cta-bar">${L("向 TA 发起约球", "Send Match Invite")}</div>
+                      <span class="kp-home-indicator" aria-hidden="true"></span>
                     </div>
                   </div>
 
@@ -9152,18 +9560,19 @@ const app = {
                         <span>5G</span>
                       </div>
                       <div class="kp-phone-title">${L("我的邀约", "My Invites")}</div>
-                      <div class="kp-dual-avatars">
+                      <div class="kp-dual-avatars" style="margin:22px 0 12px">
                         <div class="kp-dual-av"><img src="${pet.src}" alt="${pet.displayName}"/></div>
                         <div class="kp-dual-av"><img src="${PLUSH_ASSETS.bobo}" alt="Bobo"/></div>
                       </div>
                       <div style="text-align:center;font-size:12px;font-weight:800;color:var(--ink)">${L("小禾接受了邀约", "Xiaohe Accepted!")}</div>
-                      <div style="text-align:center;font-size:9px;color:var(--accent);font-weight:700;margin-top:2px">${L("双宠羁绊 +15 · 已写入提醒", "Duo Bond +15 · Calendar Synced")}</div>
-                      <div class="kp-schedule-box">
+                      <div style="text-align:center;font-size:9.5px;color:var(--accent);font-weight:700;margin-top:3px">${L("双宠羁绊 +15 · 已写入提醒", "Duo Bond +15 · Calendar Synced")}</div>
+                      <div class="kp-schedule-box" style="margin-top:14px">
                         ${L("时间：周六 15:00", "Time: Sat 15:00")}<br/>
                         ${L("地点：紫荆操场羽毛球馆", "Court: Campus Sports Hall")}<br/>
                         ${L(`搭子：${pet.shortName} &amp; 蓝莓兔 Bobo`, `Duo: ${pet.shortName} &amp; Bobo`)}
                       </div>
                       <div class="kp-cta-bar">${L("查看邀约详情", "View Details")}</div>
+                      <span class="kp-home-indicator" aria-hidden="true"></span>
                     </div>
                   </div>
                 </div>
