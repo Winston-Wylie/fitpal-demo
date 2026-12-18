@@ -2532,9 +2532,31 @@ img, svg {
   color: var(--ink-secondary);
 }
 
+.showcase-hero-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
 .showcase-hero-cta {
   width: auto;
-  padding: 14px 32px;
+  padding: 14px 30px;
+}
+
+.showcase-hero-subcta {
+  width: auto;
+  padding: 13px 22px;
+  font-size: var(--text-body);
+  font-weight: 700;
+  border: 1.5px solid rgba(30, 107, 82, 0.24);
+  background: var(--surface);
+  color: var(--accent);
+}
+
+.showcase-hero-subcta:hover {
+  background: var(--accent-soft);
 }
 
 .showcase-stage-strip {
@@ -3879,6 +3901,689 @@ img, svg {
   }
 }
 
+/* ---------- Pricing & Purchase Page (Tencent-Meeting-inspired + FitPal Cute Mint) ---------- */
+.pricing-page {
+  background: linear-gradient(180deg, #F0F8F4 0%, #F7FAF8 24%, #FFFFFF 100%);
+  min-height: calc(100vh - 60px);
+}
+
+.pricing-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.pricing-hero {
+  padding: 44px 24px 28px;
+  text-align: center;
+}
+
+.pricing-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  border: 1px solid rgba(30, 107, 82, 0.16);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.pricing-hero-mascots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.pricing-hero-pet {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 6px 16px rgba(20, 41, 33, 0.10);
+  margin: 0 -6px;
+}
+
+.pricing-hero-pet.is-mid {
+  width: 56px;
+  height: 56px;
+  z-index: 2;
+  transform: translateY(-4px);
+}
+
+.pricing-hero-pet img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pricing-h1 {
+  margin: 0 0 10px;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  line-height: 1.22;
+}
+
+.pricing-lead {
+  margin: 0 auto 20px;
+  max-width: 68ch;
+  font-size: var(--text-body);
+  color: var(--ink-secondary);
+  line-height: 1.65;
+}
+
+.pricing-perks-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pricing-perk-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  box-shadow: 0 2px 8px rgba(20, 41, 33, 0.03);
+}
+
+.pricing-active-toast {
+  margin: 22px auto 0;
+  max-width: 780px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  background: var(--accent-soft);
+  border: 1.5px solid rgba(30, 107, 82, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  text-align: left;
+  flex-wrap: wrap;
+}
+
+.pricing-active-toast-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+}
+
+.pricing-active-toast-text strong {
+  font-size: var(--text-body);
+  color: var(--accent);
+}
+
+.pricing-active-toast-text span {
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+
+.pricing-board-section {
+  padding: 8px 24px 44px;
+}
+
+.pricing-board {
+  display: grid;
+  grid-template-columns: 1fr 3.06fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.pricing-free-col {
+  display: flex;
+  padding: 47px 0 13px;
+}
+
+.pricing-free-col .pricing-card {
+  width: 100%;
+}
+
+.pricing-pro-halo {
+  background: linear-gradient(180deg, #D7F1E5 0%, #E9F7F1 34%, #F3FAF6 100%);
+  border: 1px solid rgba(30, 107, 82, 0.14);
+  border-radius: 26px;
+  padding: 0 12px 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-halo-banner {
+  min-height: 46px;
+  width: 100%;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-align: center;
+  transition: opacity 160ms var(--ease-out);
+}
+
+.pricing-halo-banner:hover {
+  opacity: 0.82;
+}
+
+.pricing-paid-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  flex: 1;
+  align-items: stretch;
+}
+
+.pricing-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 22px 18px 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 24px rgba(20, 41, 33, 0.045);
+  transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out), border-color 200ms var(--ease-out);
+}
+
+.pricing-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(20, 41, 33, 0.085);
+}
+
+.pricing-card.is-featured {
+  border: 1.5px solid rgba(30, 107, 82, 0.34);
+  box-shadow: 0 14px 32px rgba(30, 107, 82, 0.11);
+}
+
+.pricing-card.is-active-plan {
+  border: 2px solid var(--accent);
+}
+
+.pricing-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 76px;
+}
+
+.pricing-card-title-col {
+  min-width: 0;
+  flex: 1;
+}
+
+.pricing-card-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.pricing-card-name {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+.pricing-card-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-app);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.pricing-card.is-featured .pricing-card-badge {
+  border-color: rgba(30, 107, 82, 0.28);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.pricing-pet-bubble {
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 5px 14px rgba(20, 41, 33, 0.09);
+}
+
+.pricing-pet-bubble img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pricing-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  color: var(--ink);
+  line-height: 1.05;
+}
+
+.pricing-yen {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-right: 1px;
+}
+
+.pricing-int {
+  font-size: 2.35rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.pricing-dec {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.pricing-unit {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-left: 4px;
+}
+
+.pricing-subline {
+  margin: 10px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+  min-height: 44px;
+}
+
+.pricing-cta-wrap {
+  position: relative;
+  margin: 18px 0 4px;
+}
+
+.pricing-hot-pill {
+  position: absolute;
+  top: -12px;
+  right: 10px;
+  z-index: 2;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, #FCE09B 0%, #F4BC54 100%);
+  color: #5C3A06;
+  font-size: 0.72rem;
+  font-weight: 800;
+  box-shadow: 0 4px 10px rgba(209, 143, 36, 0.28);
+  pointer-events: none;
+}
+
+.pr-cta-btn {
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: transform 160ms var(--ease-out), background-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out), border-color 160ms var(--ease-out);
+}
+
+.pr-cta-btn:active {
+  transform: scale(0.98);
+}
+
+.pr-cta-btn.is-outline {
+  background: var(--surface);
+  color: var(--accent);
+  border: 1.5px solid rgba(30, 107, 82, 0.45);
+}
+
+.pr-cta-btn.is-outline:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.pr-cta-btn.is-solid {
+  background: var(--accent);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(30, 107, 82, 0.22);
+}
+
+.pr-cta-btn.is-solid:hover {
+  background: var(--accent-hover);
+}
+
+.pr-cta-btn.is-primary {
+  background: linear-gradient(135deg, #1E6B52 0%, #2D936F 100%);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(30, 107, 82, 0.28);
+}
+
+.pr-cta-btn.is-primary:hover {
+  filter: brightness(1.05);
+}
+
+.pr-cta-btn.is-lifetime {
+  background: linear-gradient(135deg, #FFFBF0 0%, #FDF2D6 100%);
+  color: #7A4F09;
+  border: 1.5px solid rgba(209, 143, 36, 0.55);
+}
+
+.pr-cta-btn.is-lifetime:hover {
+  background: linear-gradient(135deg, #FCE9B8 0%, #F7D88A 100%);
+  border-color: var(--amber);
+}
+
+.pr-cta-btn.is-active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1.5px solid var(--accent);
+  box-shadow: none;
+}
+
+.pricing-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 18px 0 16px;
+}
+
+.pricing-feat-lead {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.pricing-feat-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pricing-feat-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+.pr-check-ico {
+  color: var(--accent-mint);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.pr-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: 0.66rem;
+  font-weight: 800;
+  vertical-align: middle;
+  margin-left: 3px;
+}
+
+.pr-tag.is-hot {
+  background: var(--coral-soft);
+  color: #C24B30;
+}
+
+.pr-tag.is-new {
+  background: var(--sky-soft);
+  color: #246EA1;
+}
+
+.pr-tag.is-free {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.pricing-charity-strip {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #EEF8F2 0%, #FFFFFF 55%, #FDF7EF 100%);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.pricing-charity-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  min-width: 260px;
+}
+
+.pricing-charity-thumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 5px 14px rgba(20, 41, 33, 0.08);
+}
+
+.pricing-charity-title {
+  font-size: var(--text-body);
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+
+.pricing-charity-sub {
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+.pricing-faq-section {
+  padding: 18px 24px 56px;
+}
+
+.pricing-faq-h2 {
+  margin: 0 0 18px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ink);
+  text-align: center;
+}
+
+.pricing-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.pricing-faq-card {
+  background: var(--bg-app);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.pricing-faq-card h3 {
+  margin: 0 0 8px;
+  font-size: var(--text-body);
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.pricing-faq-card p {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+.pricing-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(20, 41, 33, 0.42);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.pricing-modal-card {
+  position: relative;
+  width: min(100%, 420px);
+  background: var(--surface);
+  border-radius: 26px;
+  padding: 24px;
+  box-shadow: 0 24px 64px rgba(20, 41, 33, 0.22);
+  border: 1px solid var(--border);
+}
+
+.pricing-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--surface-tint);
+  color: var(--ink-secondary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pricing-modal-close:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.pricing-modal-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding-right: 28px;
+}
+
+.pricing-modal-pet {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 6px 18px rgba(20, 41, 33, 0.12);
+}
+
+.pricing-modal-pet img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pricing-modal-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+
+.pricing-modal-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.pricing-modal-price {
+  margin-top: 3px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.pricing-modal-price span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.pricing-modal-summary {
+  background: var(--bg-app);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 14px;
+}
+
+.pricing-modal-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+
+.pricing-modal-note {
+  margin: 0 0 16px;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+.pricing-modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+@media (max-width: 1120px) {
+  .pricing-board {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .pricing-free-col {
+    padding: 0;
+  }
+}
+
 @media (max-width: 980px) {
   .kp-grid-3 {
     grid-template-columns: 1fr;
@@ -3902,8 +4607,13 @@ img, svg {
     grid-template-columns: repeat(2, 1fr);
   }
   .grid-3,
-  .grid-2 {
+  .grid-2,
+  .pricing-paid-grid,
+  .pricing-faq-grid {
     grid-template-columns: 1fr;
+  }
+  .pricing-subline {
+    min-height: 0;
   }
 }
 
@@ -3964,15 +4674,24 @@ img, svg {
   }
   .desktop-bar {
     height: 52px;
-    padding: 0 10px;
-    gap: 6px;
+    padding: 0 8px;
+    gap: 5px;
   }
   .mobile-device-nav {
     top: 52px;
     padding: 8px 10px;
   }
+  .brand-lockup {
+    gap: 5px;
+    flex-shrink: 0;
+  }
+  .brand-logo-3d {
+    width: 28px !important;
+    height: 28px !important;
+    border-radius: 8px !important;
+  }
   .brand-wordmark {
-    font-size: 1rem;
+    font-size: 0.88rem;
   }
   .brand-sub,
   .bar-actions {
@@ -3980,14 +4699,43 @@ img, svg {
   }
   .mode-switch {
     padding: 3px;
+    flex-shrink: 0;
   }
   .mode-switch-btn {
-    padding: 5px 9px;
-    font-size: 0.75rem;
+    padding: 5px 7px;
+    font-size: 0.71rem;
+    white-space: nowrap;
   }
   .lang-btn {
-    padding: 4px 7px;
-    font-size: 0.72rem;
+    padding: 4px 6px;
+    font-size: 0.7rem;
+  }
+  .pricing-hero {
+    padding: 30px 16px 20px;
+  }
+  .pricing-board-section {
+    padding: 6px 16px 32px;
+  }
+  .pricing-faq-section {
+    padding: 12px 16px 40px;
+  }
+  .pricing-pro-halo {
+    padding: 0 10px 10px;
+    border-radius: 22px;
+  }
+  .pricing-halo-banner {
+    font-size: 0.78rem;
+    padding: 10px 8px;
+  }
+  .pricing-card {
+    padding: 18px 16px 20px;
+  }
+  .pricing-charity-left {
+    min-width: 0;
+  }
+  .pricing-charity-strip .btn-soft {
+    width: 100%;
+    text-align: center;
   }
   .app-workspace {
     padding: 12px 10px 44px;
@@ -4074,6 +4822,12 @@ img, svg {
     width: 56px;
     height: 56px;
     border-radius: 16px;
+  }
+}
+
+@media (max-width: 365px) {
+  .brand-wordmark {
+    display: none;
   }
 }
 
@@ -4751,6 +5505,134 @@ const USER_REVIEWS = [
   }
 ];
 
+/* FitPal Pricing Plans & Conversion Copy (Tencent-Meeting-inspired 4-tier architecture) */
+const PRICING_PLANS = [
+  {
+    id: "trial",
+    tier: "free",
+    petKey: "pip",
+    petBg: "#F9F1E8",
+    name: "限时体验版",
+    badge: "限时 30 天免费",
+    priceInt: "0",
+    priceDec: "",
+    unit: "/ 首 30 天",
+    subline: "限时免费体验 30 天，到期自动签约月度服务包 ¥9.9 / 30 天，随时可取消",
+    cta: "免费体验 30 天",
+    ctaStyle: "outline",
+    ribbon: "",
+    bonusCoins: 100,
+    charityGrams: 100,
+    dueToday: "¥0.00",
+    billingNote: "今日实付 ¥0.00；享 30 天全功能免费体验，到期前 3 天暖心提醒，未取消将按 ¥9.9 / 30 天自动续费（支持一键退订）。",
+    leadTitle: "包含功能",
+    features: [
+      { text: "领养 8 款官方羊毛毡运动伙伴" },
+      { text: "10 题 SPTI 16 型运动人格测评与分享卡" },
+      { text: "每日免费保障餐 + AI 轻量运动任务推荐" },
+      { text: "30 天全功能限时免费体验（绝不暗扣）", tag: "限时", tagType: "free" },
+      { text: "校园运动搭子基础匹配与公益跑粮通道" }
+    ]
+  },
+  {
+    id: "monthly",
+    tier: "paid",
+    petKey: "doubao_wave",
+    petBg: "#E6F6EE",
+    name: "月度服务包",
+    badge: "适合轻度尝鲜",
+    priceInt: "9",
+    priceDec: ".9",
+    unit: "/ 30 天",
+    subline: "首 30 天 ¥0 免费体验 · 到期自动续费，折合每天仅 ¥0.33",
+    cta: "0 元开启月度体验",
+    ctaStyle: "solid",
+    ribbon: "",
+    bonusCoins: 300,
+    charityGrams: 200,
+    dueToday: "¥0.00（首 30 天免费）",
+    billingNote: "开通即享首 30 天免费体验，第 31 天起自动签约月度服务包 ¥9.9 / 30 天，App 内随时一键取消。",
+    leadTitle: "免费版所有功能，以及",
+    features: [
+      { text: "无限次真宠照片生成 3D 羊毛毡分身", tag: "HOT", tagType: "hot" },
+      { text: "无限 AI 运动私教对话与 SPTI 周节奏规划" },
+      { text: "Apple Watch / 运动手环 / 车机全端互通" },
+      { text: "每月赠送 300 运动金币 + 季度限定穿搭" },
+      { text: "解锁毛绒星球全 4 大区域与 13 枚珐琅勋章" }
+    ]
+  },
+  {
+    id: "annual",
+    tier: "paid",
+    featured: true,
+    petKey: "bobo",
+    petBg: "#F0EDFE",
+    name: "年度成长卡",
+    badge: "坚持养成首选",
+    priceInt: "99",
+    priceDec: "",
+    unit: "/ 年",
+    subline: "折合仅 ¥8.25 / 月 · 比月付立省 ¥19.8，同享首 30 天免费",
+    cta: "立即开通年卡",
+    ctaStyle: "primary",
+    ribbon: "最划算",
+    bonusCoins: 600,
+    charityGrams: 500,
+    dueToday: "¥99.00 / 年（含 30 天加赠期）",
+    billingNote: "年卡折合每月 ¥8.25，比月度服务包直省 ¥19.8；同步配捐流浪猫狗口粮并签发年度公益守护证书。",
+    leadTitle: "月度服务包所有功能，以及",
+    features: [
+      { text: "宠物 7 组高清动作 + 节日限定毛绒服饰", tag: "NEW", tagType: "new" },
+      { text: "校园约球「默契加倍卡」与无限双人日记" },
+      { text: "每月额外赠 600 金币 + 泡泡浴玩具礼包" },
+      { text: "六维运动能力月报与专属健康恢复提醒" },
+      { text: "年度配捐 12 kg 流浪猫狗口粮（电子证书）" }
+    ]
+  },
+  {
+    id: "lifetime",
+    tier: "paid",
+    petKey: "realCorgi3d",
+    petBg: "#FDF4E6",
+    name: "永久守护版",
+    badge: "一次买断",
+    priceInt: "199",
+    priceDec: "",
+    unit: "/ 永久",
+    subline: "一次性买断，永久告别续费 · 两年回本，含未来全部新 IP",
+    cta: "买断永久陪伴",
+    ctaStyle: "lifetime",
+    ribbon: "",
+    bonusCoins: 1500,
+    charityGrams: 1000,
+    dueToday: "¥199.00（一次买断）",
+    billingNote: "一次支付永久生效，无任何后续续费；终身享全部未来新宠物 IP、多宠切换位与创始守护官金色徽章。",
+    leadTitle: "年度成长卡所有功能，以及",
+    features: [
+      { text: "终身解锁未来全部原创羊毛毡新 IP", tag: "限免", tagType: "free" },
+      { text: "多宠切换位（同时养 3 只 3D 分身全端联动）" },
+      { text: "永久「毛绒星球创始守护官」金色徽章" },
+      { text: "优先内测 AR 伴跑与智能车机定制主题" },
+      { text: "终身绑定校园流浪动物 TNR 救助守护计划" }
+    ]
+  }
+];
+
+const PRICING_FAQS = [
+  {
+    q: "30 天免费体验到期后会自动扣费吗？",
+    a: "新用户可 0 元畅享 30 天全功能体验；到期前 3 天你的毛绒伙伴会发送温和提醒，如继续陪伴则自动签约 ¥9.9 / 30 天月度服务包，也可以在 App 内随时 1 秒取消，绝不设置取消门槛。"
+  },
+  {
+    q: "手机、Apple Watch、运动手环和车机需要分开付费吗？",
+    a: "完全不需要。同一 FitPal 账号支持全场景多端实时协同，切换 3D 宠物、手环记步与车机座舱显示均已包含在会员服务中，零额外硬件订阅费。"
+  },
+  {
+    q: "如果不续费，我的毛绒宠物会生病或掉级吗？",
+    a: "绝对不会！FitPal 坚持零愧疚正向激励：基础喂养、每日免费保障餐、已解锁勋章与成长记录永久保留，宠物永不生病、永不掉级。"
+  }
+];
+
 /* FitPal Bilingual Localization Layer (ZH / EN) */
 
 function isEn() {
@@ -5277,6 +6159,107 @@ function locPetName(petId, rawName) {
   }
   if (rawName === "我的专属毛绒伙伴") return "My Plush Buddy";
   return rawName;
+}
+
+const PRICING_PLANS_EN = {
+  trial: {
+    name: "Free Trial",
+    badge: "30 Days Free",
+    unit: "/ first 30 days",
+    subline: "Free 30-day full trial, then auto-renews at ¥9.9 / 30 days (cancel anytime)",
+    cta: "Start 30-Day Trial",
+    ribbon: "",
+    dueToday: "¥0.00",
+    billingNote: "Pay ¥0.00 today for a 30-day full trial. We'll nudge you gently 3 days before renewal (¥9.9 / 30 days); cancel in 1 tap anytime.",
+    leadTitle: "Includes",
+    features: [
+      { text: "Adopt all 8 original needle-felted sports pals" },
+      { text: "10-question SPTI personality test & share card" },
+      { text: "Daily free comfort meal + AI light workout quests" },
+      { text: "Full 30-day limited-time free access", tag: "FREE", tagType: "free" },
+      { text: "Campus buddy matching & stray-pet charity miles" }
+    ]
+  },
+  monthly: {
+    name: "Monthly Pal",
+    badge: "Flexible",
+    unit: "/ 30 days",
+    subline: "Starts with 30 days ¥0 free trial · Just ¥0.33 / day after",
+    cta: "Try 30 Days Free",
+    ribbon: "",
+    dueToday: "¥0.00 (First 30 Days Free)",
+    billingNote: "Enjoy 30 full days free first, then ¥9.9 every 30 days automatically. Cancel anytime inside the app.",
+    leadTitle: "Everything in Trial, plus",
+    features: [
+      { text: "Unlimited real-pet photo to 3D plush twins", tag: "HOT", tagType: "hot" },
+      { text: "Unlimited AI coach chat & SPTI weekly plans" },
+      { text: "Live sync across Watch, Smart Band & EV Cockpit" },
+      { text: "300 bonus Move Coins monthly + seasonal outfits" },
+      { text: "All 4 Fluffy Planet zones & 13 enamel badges" }
+    ]
+  },
+  annual: {
+    name: "Annual",
+    badge: "Popular",
+    unit: "/ year",
+    subline: "Only ¥8.25 / mo · Save ¥19.8 vs monthly + 30-day trial included",
+    cta: "Get Annual Plan",
+    ribbon: "Best Value",
+    dueToday: "¥99.00 / year (+30 bonus days)",
+    billingNote: "Just ¥8.25/mo -- save ¥19.8/yr vs monthly, plus 12 kg stray pet kibble matched with your digital guardian certificate.",
+    leadTitle: "Everything in Monthly, plus",
+    features: [
+      { text: "7 HD animated pet poses & holiday plush outfits", tag: "NEW", tagType: "new" },
+      { text: "Campus Duo Bond Boosters & unlimited diary logs" },
+      { text: "600 extra Move Coins/mo + bubble bath toy bundle" },
+      { text: "6-dim ability monthly report & smart recovery alerts" },
+      { text: "12 kg stray cat & dog kibble donated yearly" }
+    ]
+  },
+  lifetime: {
+    name: "Lifetime",
+    badge: "One-Time",
+    unit: "/ lifetime",
+    subline: "Pay once, never renew again · Pays for itself in 2 years",
+    cta: "Unlock Lifetime",
+    ribbon: "",
+    dueToday: "¥199.00 (One-Time)",
+    billingNote: "Single payment unlocks FitPal forever -- zero recurring bills, all future plush IPs, 3-pet slots, and Founding Guardian badge.",
+    leadTitle: "Everything in Annual, plus",
+    features: [
+      { text: "Lifetime access to all future original plush IPs", tag: "FREE", tagType: "free" },
+      { text: "Multi-pet slots (sync up to 3 active 3D twins)" },
+      { text: "Permanent Founding Guardian gold frame & badge" },
+      { text: "Early beta for AR running buddy & EV themes" },
+      { text: "Lifetime campus stray TNR rescue sponsorship" }
+    ]
+  }
+};
+
+const PRICING_FAQS_EN = [
+  {
+    q: "How does the 30-day free trial billing work?",
+    a: "New members get 30 days of full access for ¥0. Your plush buddy sends a gentle reminder 3 days before day 30; keep going at ¥9.9 / 30 days or cancel in 1 tap with zero friction."
+  },
+  {
+    q: "Do I pay separately for Apple Watch, Band, and EV Cockpit?",
+    a: "Never. One FitPal account syncs seamlessly across iPhone, Apple Watch, FitPal Smart Band, and EV Car Cockpit with zero extra device fees."
+  },
+  {
+    q: "Will my plush pet get sick or lose levels if I cancel?",
+    a: "Never! FitPal is 100% guilt-free: daily free comfort meals, streaks, badges, and your pet's memories stay safe forever."
+  }
+];
+
+function locPlan(plan) {
+  if (!plan || !isEn() || !PRICING_PLANS_EN[plan.id]) return plan;
+  return { ...plan, ...PRICING_PLANS_EN[plan.id] };
+}
+
+function locPricingFaq(idx) {
+  const base = PRICING_FAQS[idx];
+  if (!isEn() || !PRICING_FAQS_EN[idx]) return base;
+  return PRICING_FAQS_EN[idx];
 }
 
 /* FitPal Visual Engine — Real 3D Needle-Felted Plush Pets, Brand Logo, 12 Badges, Radar & Share Poster */
@@ -6297,6 +7280,8 @@ const app = {
   petBounce: false,
   floatingText: null,
   modal: null, // null | { type, ... }
+  pricingModal: null, // null | planId
+  pricingNotice: null, // null | { planName, bonusCoins, charityGrams }
   toastMsg: null,
   toastTimer: null,
   confettiActive: false,
@@ -6437,11 +7422,50 @@ const app = {
 
   setShellMode(mode) {
     this.shellMode = mode;
+    this.pricingModal = null;
     if (mode === "app" && this.showSplash) {
       this.showSplash = false;
     }
     this.render();
     window.scrollTo({ top: 0, behavior: "smooth" });
+  },
+
+  openPricingModal(planId) {
+    this.pricingModal = planId;
+    this.render();
+  },
+
+  closePricingModal() {
+    this.pricingModal = null;
+    this.render();
+  },
+
+  confirmPricingPlan(planId) {
+    const raw = PRICING_PLANS.find((p) => p.id === planId);
+    if (!raw) return;
+    const plan = locPlan(raw);
+    const prevPlan = this.state.activePlan || null;
+    this.state.activePlan = planId;
+    let grantedCoins = 0;
+    let grantedGrams = 0;
+    if (prevPlan !== planId) {
+      grantedCoins = raw.bonusCoins || 0;
+      grantedGrams = raw.charityGrams || 0;
+      this.state.coins += grantedCoins;
+      this.state.charityGrams = (this.state.charityGrams || 0) + grantedGrams;
+      if (grantedGrams > 0) {
+        this.state.charityDonations = (this.state.charityDonations || 0) + 1;
+      }
+      saveState();
+    }
+    this.pricingModal = null;
+    this.pricingNotice = {
+      planId,
+      planName: plan.name,
+      bonusCoins: grantedCoins,
+      charityGrams: grantedGrams
+    };
+    this.render();
   },
 
   go(route, opts = {}) {
@@ -7667,16 +8691,24 @@ const app = {
   render() {
     const root = document.getElementById("root");
     if (!root) return;
+    let bodyHtml = "";
+    if (this.shellMode === "showcase") {
+      bodyHtml = this.renderShowcasePage();
+    } else if (this.shellMode === "pricing") {
+      bodyHtml = this.renderPricingPage();
+    } else {
+      bodyHtml = this.renderAppWorkspace();
+    }
     root.innerHTML = `
       ${this.renderDesktopBar()}
-      ${this.shellMode === "showcase" ? this.renderShowcasePage() : this.renderAppWorkspace()}
+      ${bodyHtml}
     `;
   },
 
   renderDesktopBar() {
     return `
       <header class="desktop-bar">
-        <div class="brand-lockup">
+        <div class="brand-lockup" style="cursor:pointer" onclick="app.setShellMode('app')">
           ${renderBrandLogo(34)}
           <div>
             <div class="brand-wordmark">FitPal</div>
@@ -7685,8 +8717,9 @@ const app = {
         </div>
 
         <div class="mode-switch" role="tablist" aria-label="${L("视图切换", "View Switch")}">
-          <button class="mode-switch-btn ${this.shellMode === "app" ? "active" : ""}" onclick="app.setShellMode('app')">${L("APP 体验", "App Demo")}</button>
-          <button class="mode-switch-btn ${this.shellMode === "showcase" ? "active" : ""}" onclick="app.setShellMode('showcase')">${L("产品介绍页", "Showcase")}</button>
+          <button type="button" class="mode-switch-btn ${this.shellMode === "app" ? "active" : ""}" onclick="app.setShellMode('app')">${L("APP 体验", "Demo")}</button>
+          <button type="button" class="mode-switch-btn ${this.shellMode === "showcase" ? "active" : ""}" onclick="app.setShellMode('showcase')">${L("产品介绍页", "Overview")}</button>
+          <button type="button" class="mode-switch-btn ${this.shellMode === "pricing" ? "active" : ""}" onclick="app.setShellMode('pricing')">${L("定价与购买", "Pricing")}</button>
         </div>
 
         <div class="bar-right">
@@ -9464,7 +10497,10 @@ const app = {
           <div class="showcase-inner">
             <h1 class="showcase-h1">${L("把枯燥运动，变成陪伴一只毛绒伙伴的日常冒险", "Turn Exercise into a Daily Adventure with Your Plush AI Pet")}</h1>
             <p class="showcase-lead">${L("FitPal 用 AI 运动人格、自定义 3D 羊毛毡数字分身与正向游戏化循环，帮助有运动意愿的年轻人迈出第一步、稳住每一周、遇见真搭子。", "FitPal blends 16-type SPTI sports personality, 3D needle-felted pet twins, wearable sync, and guilt-free gamification so moving every week feels effortless.")}</p>
-            <button class="btn-primary showcase-hero-cta" onclick="app.setShellMode('app')">${L("立即进入 FitPal 交互体验 →", "Launch Interactive FitPal Demo →")}</button>
+            <div class="showcase-hero-actions">
+              <button class="btn-primary showcase-hero-cta" onclick="app.setShellMode('app')">${L("立即进入 FitPal 交互体验 →", "Launch Interactive FitPal Demo →")}</button>
+              <button class="btn-soft showcase-hero-subcta" onclick="app.setShellMode('pricing')">${L("查看定价 · 限时免费 30 天", "Pricing · 30-Day Free Trial")}</button>
+            </div>
 
             <div class="showcase-stage-strip">
               ${OFFICIAL_PETS.map((rawP) => {
@@ -10066,11 +11102,223 @@ const app = {
         </section>
 
         <footer style="padding:40px 28px;text-align:center;background:var(--surface);color:var(--ink-muted);font-size:var(--text-sm)">
-          <div style="margin-bottom:14px">
+          <div style="margin-bottom:14px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
             <button class="btn-primary" style="width:auto;padding:12px 28px" onclick="app.setShellMode('app')">${L("进入 FitPal 交互演示 →", "Open Interactive FitPal Demo →")}</button>
+            <button class="btn-soft" style="width:auto;padding:12px 24px" onclick="app.setShellMode('pricing')">${L("查看定价与购买方案", "View Pricing & Plans")}</button>
           </div>
           FitPal · ${L("AI 运动伙伴数字宠物分身", "AI Fitness Pet Companion")} · Small Moves. Big Love. Real Connections.
         </footer>
+      </div>
+    `;
+  },
+
+  /* ---------- PRICING & PLANS PAGE (Tencent-Meeting-inspired + FitPal Cute Mint Style) ---------- */
+  renderPricingPage() {
+    const activePlanId = this.state.activePlan || null;
+    const freeRaw = PRICING_PLANS.find((p) => p.tier === "free");
+    const paidRaws = PRICING_PLANS.filter((p) => p.tier === "paid");
+
+    const checkIcon = `
+      <svg class="pr-check-ico" viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true">
+        <path d="M3.2 8.4L6.4 11.6L12.8 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    `;
+
+    const renderPlanCard = (rawPlan) => {
+      const p = locPlan(rawPlan);
+      const isActive = activePlanId === p.id;
+      const petSrc = PLUSH_ASSETS[rawPlan.petKey] || PLUSH_ASSETS.doubao_wave;
+      const btnCls =
+        p.ctaStyle === "outline" ? "pr-cta-btn is-outline" :
+        p.ctaStyle === "primary" ? "pr-cta-btn is-primary" :
+        p.ctaStyle === "lifetime" ? "pr-cta-btn is-lifetime" :
+        "pr-cta-btn is-solid";
+
+      return `
+        <article class="pricing-card ${rawPlan.featured ? "is-featured" : ""} ${rawPlan.tier === "free" ? "is-free-card" : ""} ${isActive ? "is-active-plan" : ""}">
+          <div class="pricing-card-head">
+            <div class="pricing-card-title-col">
+              <div class="pricing-card-title-row">
+                <h2 class="pricing-card-name">${p.name}</h2>
+                <span class="pricing-card-badge">${p.badge}</span>
+              </div>
+              <div class="pricing-price-row num">
+                <span class="pricing-yen">¥</span>
+                <span class="pricing-int">${rawPlan.priceInt}</span>
+                ${rawPlan.priceDec ? `<span class="pricing-dec">${rawPlan.priceDec}</span>` : ""}
+                <span class="pricing-unit">${p.unit}</span>
+              </div>
+            </div>
+            <div class="pricing-pet-bubble" style="background:${rawPlan.petBg}">
+              <img src="${petSrc}" alt="${p.name}" draggable="false"/>
+            </div>
+          </div>
+
+          <p class="pricing-subline">${p.subline}</p>
+
+          <div class="pricing-cta-wrap">
+            ${p.ribbon ? `<span class="pricing-hot-pill">${p.ribbon}</span>` : ""}
+            <button type="button" class="${btnCls} ${isActive ? "is-active" : ""}" onclick="app.openPricingModal('${p.id}')">
+              ${isActive ? L("当前已开通 ✓", "Active Plan ✓") : p.cta}
+            </button>
+          </div>
+
+          <div class="pricing-divider"></div>
+
+          <div class="pricing-feat-lead">${p.leadTitle}</div>
+          <ul class="pricing-feat-list">
+            ${p.features.map((f) => `
+              <li>
+                ${checkIcon}
+                <span>
+                  ${f.text}${f.tag ? ` <span class="pr-tag is-${f.tagType || "new"}">${f.tag}</span>` : ""}
+                </span>
+              </li>
+            `).join("")}
+          </ul>
+        </article>
+      `;
+    };
+
+    const modalRaw = this.pricingModal ? PRICING_PLANS.find((p) => p.id === this.pricingModal) : null;
+    const modalPlan = modalRaw ? locPlan(modalRaw) : null;
+
+    return `
+      <div class="pricing-page">
+        <section class="pricing-hero">
+          <div class="pricing-inner">
+            <div class="pricing-hero-pill">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+                <path d="M8 1L9.8 6.2L15 8L9.8 9.8L8 15L6.2 9.8L1 8L6.2 6.2L8 1Z"/>
+              </svg>
+              <span>${L("限时福利 · 新用户 0 元畅享 30 天全功能免费体验", "Limited-Time Offer · Enjoy 30 Days Full Access for ¥0")}</span>
+            </div>
+
+            <div class="pricing-hero-mascots" aria-hidden="true">
+              <span class="pricing-hero-pet" style="background:#E6F6EE"><img src="${PLUSH_ASSETS.doubao_wave}" alt=""/></span>
+              <span class="pricing-hero-pet is-mid" style="background:#F0EDFE"><img src="${PLUSH_ASSETS.bobo}" alt=""/></span>
+              <span class="pricing-hero-pet" style="background:#E6F5EE"><img src="${PLUSH_ASSETS.momo}" alt=""/></span>
+            </div>
+
+            <h1 class="pricing-h1">${L("选一位长期陪伴的毛绒运动伙伴", "Choose Your Plush Companion Plan")}</h1>
+            <p class="pricing-lead">${L("产品限时免费体验 30 天（到期自动签约月度服务包 ¥9.9 / 30 天，随时可取消），也可直接升级 ¥99 / 年成长卡或 ¥199 永久买断；基础喂养与每日打卡永久免费。", "Enjoy a 30-day free trial (auto-renews at ¥9.9 / 30 days, cancel anytime), or save with ¥99 / year or ¥199 lifetime access. Daily comfort meals stay free forever.")}</p>
+
+            <div class="pricing-perks-strip">
+              <span class="pricing-perk-chip">${L("30 天 ¥0 无忧试用", "30-Day ¥0 Free Trial")}</span>
+              <span class="pricing-perk-chip">${L("自动签约随时 1 秒取消", "Cancel Anytime in 1 Tap")}</span>
+              <span class="pricing-perk-chip">${L("手机 · 手表 · 手环 · 车机全端同步", "Phone · Watch · Band · EV Sync")}</span>
+              <span class="pricing-perk-chip">${L("每份订阅配捐流浪毛孩口粮", "Donates Stray Pet Kibble")}</span>
+            </div>
+
+            ${this.pricingNotice ? `
+              <div class="pricing-active-toast">
+                <div class="pricing-active-toast-text">
+                  <strong>${L(`已开通「${this.pricingNotice.planName}」（Demo 体验生效）`, `Activated "${this.pricingNotice.planName}" (Demo Active)`)}</strong>
+                  <span>${this.pricingNotice.bonusCoins > 0 ? L(`已发放 +${this.pricingNotice.bonusCoins} 运动金币，并同步配捐 ${this.pricingNotice.charityGrams} g 流浪猫狗口粮。`, `Credited +${this.pricingNotice.bonusCoins} Move Coins and donated ${this.pricingNotice.charityGrams} g stray pet kibble.`) : L("你的专属会员权益已全端同步生效。", "Your companion perks are synced across all devices.")}</span>
+                </div>
+                <button type="button" class="btn-primary" style="width:auto;padding:10px 18px" onclick="app.setShellMode('app')">${L("立即去陪伴宠物 →", "Go to My Companion →")}</button>
+              </div>
+            ` : ""}
+          </div>
+        </section>
+
+        <section class="pricing-board-section">
+          <div class="pricing-inner">
+            <div class="pricing-board">
+              <div class="pricing-free-col">
+                ${renderPlanCard(freeRaw)}
+              </div>
+
+              <div class="pricing-pro-halo">
+                <button type="button" class="pricing-halo-banner" onclick="app.openPricingModal('annual')">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+                    <path d="M8 1L9.8 6.2L15 8L9.8 9.8L8 15L6.2 9.8L1 8L6.2 6.2L8 1Z"/>
+                  </svg>
+                  <span>${L("升级 AI 陪伴额度，畅享真宠 3D 定制、全端穿戴互通与流浪毛孩公益配捐 ›", "Upgrade AI companion perks for unlimited 3D twins, full wearable sync & stray rescue ›")}</span>
+                </button>
+                <div class="pricing-paid-grid">
+                  ${paidRaws.map((raw) => renderPlanCard(raw)).join("")}
+                </div>
+              </div>
+            </div>
+
+            <div class="pricing-charity-strip">
+              <div class="pricing-charity-left">
+                <img src="${PLUSH_ASSETS.realCat3d}" alt="${L("公益毛孩", "Charity Pet")}" class="pricing-charity-thumb"/>
+                <div>
+                  <div class="pricing-charity-title">${L("Guardian Pal 公益温暖承诺：每一次付费都在守护流浪毛孩", "Guardian Pal Social Promise: Every Plan Feeds Real Strays")}</div>
+                  <div class="pricing-charity-sub">${L("月度服务包、年度成长卡与永久守护版均会同步向校园及社区流浪猫狗救助池配捐 200 g -- 12 kg 口粮，并签发可查验的电子守护证书。", "Every Monthly, Annual, or Lifetime plan funds 200 g to 12 kg of real kibble for campus & community stray rescues with a verifiable digital certificate.")}</div>
+                </div>
+              </div>
+              <button type="button" class="btn-soft" style="flex-shrink:0" onclick="app.go('explore',{subTab:{exploreTab:'charity'}})">${L("查看公益台账 →", "View Rescue Ledger →")}</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="pricing-faq-section">
+          <div class="pricing-inner">
+            <h2 class="pricing-faq-h2">${L("关于定价与 30 天免费体验的常见疑问", "Frequently Asked Questions")}</h2>
+            <div class="pricing-faq-grid">
+              ${PRICING_FAQS.map((_, idx) => {
+                const faq = locPricingFaq(idx);
+                return `
+                  <div class="pricing-faq-card">
+                    <h3>${faq.q}</h3>
+                    <p>${faq.a}</p>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        </section>
+
+        <footer style="padding:36px 28px;text-align:center;background:var(--surface);color:var(--ink-muted);font-size:var(--text-sm);border-top:1px solid var(--border)">
+          <div style="margin-bottom:14px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
+            <button class="btn-primary" style="width:auto;padding:12px 26px" onclick="app.setShellMode('app')">${L("进入 FitPal 交互演示 →", "Open Interactive FitPal Demo →")}</button>
+            <button class="btn-soft" style="width:auto;padding:12px 22px" onclick="app.setShellMode('showcase')">${L("返回产品介绍页", "Back to Overview")}</button>
+          </div>
+          FitPal · ${L("Demo 演示定价页 · 不会发生真实扣费", "Demo Pricing Preview · No Real Charges")} · Small Moves. Big Love.
+        </footer>
+
+        ${modalPlan ? `
+          <div class="pricing-modal-backdrop" onclick="if(event.target===this)app.closePricingModal()">
+            <div class="pricing-modal-card" role="dialog" aria-modal="true">
+              <button type="button" class="pricing-modal-close" onclick="app.closePricingModal()" aria-label="${L("关闭", "Close")}">✕</button>
+              <div class="pricing-modal-head">
+                <div class="pricing-modal-pet" style="background:${modalRaw.petBg}">
+                  <img src="${PLUSH_ASSETS[modalRaw.petKey] || PLUSH_ASSETS.doubao_wave}" alt="${modalPlan.name}"/>
+                </div>
+                <div>
+                  <div class="pricing-modal-kicker">${L("FitPal 会员开通确认（Demo 模拟）", "FitPal Plan Preview (Demo Mode)")}</div>
+                  <h3 class="pricing-modal-title">${modalPlan.name}</h3>
+                  <div class="pricing-modal-price num">¥${modalRaw.priceInt}${modalRaw.priceDec} <span>${modalPlan.unit}</span></div>
+                </div>
+              </div>
+
+              <div class="pricing-modal-summary">
+                <div class="pricing-modal-row">
+                  <span>${L("今日实付金额", "Due Today")}</span>
+                  <strong class="num" style="color:var(--accent)">${modalPlan.dueToday}</strong>
+                </div>
+                <div class="pricing-modal-row">
+                  <span>${L("开通即赠运动金币", "Instant Move Coins")}</span>
+                  <strong class="num">+${modalRaw.bonusCoins} ${L("金币", "Coins")}</strong>
+                </div>
+                <div class="pricing-modal-row">
+                  <span>${L("同步配捐流浪猫狗粮", "Stray Pet Food Matched")}</span>
+                  <strong class="num">+${modalRaw.charityGrams} g</strong>
+                </div>
+              </div>
+
+              <p class="pricing-modal-note">${modalPlan.billingNote}</p>
+
+              <div class="pricing-modal-actions">
+                <button type="button" class="btn-primary" style="width:100%" onclick="app.confirmPricingPlan('${modalPlan.id}')">${L("确认开启体验（Demo 零扣费）", "Activate Now (Demo · ¥0 Charge)")}</button>
+                <button type="button" class="btn-soft" style="width:100%" onclick="app.closePricingModal()">${L("再看看其他方案", "Compare Other Plans")}</button>
+              </div>
+            </div>
+          </div>
+        ` : ""}
       </div>
     `;
   }
