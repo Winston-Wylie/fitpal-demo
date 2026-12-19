@@ -2059,6 +2059,14 @@ img, svg {
   font-weight: 700;
   white-space: nowrap;
   box-shadow: 0 4px 12px rgba(20, 41, 33, 0.12);
+  opacity: 1;
+  transition: opacity 480ms ease, transform 480ms ease;
+}
+
+.mood-sticker.is-fading {
+  opacity: 0;
+  transform: translateX(-50%) translateY(4px) scale(0.94);
+  pointer-events: none;
 }
 
 .mood-bowl {
@@ -2484,6 +2492,30 @@ img, svg {
 }
 
 /* Charity Page & Certificate Upgrades */
+.charity-hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.charity-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+}
+
+.charity-hero-title {
+  margin: 0 0 8px;
+  font-size: var(--text-heading);
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.3;
+  word-break: keep-all;
+}
+
 .charity-badge-live {
   padding: 3px 9px;
   border-radius: var(--radius-pill);
@@ -2642,6 +2674,10 @@ img, svg {
   background: var(--bg-app);
   border: 1px solid var(--border);
   margin-bottom: 12px;
+}
+
+.charity-cert-stats-2 {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .charity-cert-stats div {
@@ -5691,10 +5727,10 @@ const CHARITY_STRAYS = [
 const CHARITY_PARTNERS = [
   {
     id: "tencent-gongyi",
-    name: "腾讯公益 · 流浪动物救助专题",
-    badge: "官方公募平台",
-    url: "https://gongyi.qq.com/",
-    desc: "前往腾讯公益官网搜索「流浪动物」「流浪猫狗救助」，可直接参与公开透明的公益捐助与月捐计划。"
+    name: "腾讯公益 · 流浪动物救助项目",
+    badge: "直达官方项目",
+    url: "https://gongyi.qq.com/succor/detail.htm?id=3019930",
+    desc: "点击直达腾讯公益流浪动物救助项目详情页，可在线查看项目公示并参与真实公益捐助。"
   },
   {
     id: "csapa",
@@ -6649,9 +6685,9 @@ const PRICING_FAQS_EN = [
 
 const CHARITY_PARTNERS_EN = {
   "tencent-gongyi": {
-    name: "Tencent Charity · Stray Animal Rescue",
-    badge: "Official Platform",
-    desc: "Visit Tencent Charity (gongyi.qq.com) and search 'stray animal rescue' to explore verified public rescue campaigns & monthly giving."
+    name: "Tencent Charity · Stray Animal Rescue Project",
+    badge: "Direct Project Link",
+    desc: "Jump directly to the verified Tencent Charity stray animal rescue project page to view public progress and support directly."
   },
   "csapa": {
     name: "China Small Animal Protection Assoc. (CSAPA)",
@@ -6837,14 +6873,16 @@ function renderPetSvg(petId, opts = {}) {
   }
 
   let moodOverlay = "";
-  if (mood === "begging") {
-    moodOverlay = `<div class="mood-sticker mood-bowl">${L("饿饿求投喂", "Hungry!")}</div>`;
-  } else if (mood === "bath") {
-    moodOverlay = `<div class="mood-sticker mood-bath">${L("泡泡浴香香", "Bubble Bath")}</div>`;
-  } else if (mood === "petted") {
-    moodOverlay = `<div class="mood-sticker mood-heart">${L("好开心", "So Happy")}</div>`;
-  } else if (mood === "eating") {
-    moodOverlay = `<div class="mood-sticker mood-eat">${L("真香嚼嚼", "Yummy!")}</div>`;
+  if (opts.showMoodBadge) {
+    if (mood === "begging") {
+      moodOverlay = `<div class="mood-sticker mood-bowl">${L("饿饿求投喂", "Hungry!")}</div>`;
+    } else if (mood === "bath") {
+      moodOverlay = `<div class="mood-sticker mood-bath">${L("泡泡浴香香", "Bubble Bath")}</div>`;
+    } else if (mood === "petted") {
+      moodOverlay = `<div class="mood-sticker mood-heart">${L("好开心", "So Happy")}</div>`;
+    } else if (mood === "eating") {
+      moodOverlay = `<div class="mood-sticker mood-eat">${L("真香嚼嚼", "Yummy!")}</div>`;
+    }
   }
 
   const ringAccent = petId === "kiko" && mood !== "wave" && mood !== "bath" ? "plush-ring-lavender" : "plush-ring-mint";
@@ -7745,6 +7783,8 @@ const app = {
   },
   petMoodTemp: null,
   petMoodTimer: null,
+  moodFadeTimer: null,
+  showMoodPill: false,
   petBounce: false,
   floatingText: null,
   modal: null, // null | { type, ... }
@@ -8035,26 +8075,58 @@ const app = {
     }, 2000);
   },
 
-  setTempMood(mood, floatMsg) {
+  setTempMood(mood, floatMsg, opts = {}) {
+    const showPill = Boolean(opts.showPill);
+    const holdMs = showPill ? (opts.durationMs || 2000) : 1500;
     this.petMoodTemp = mood;
+    this.showMoodPill = showPill;
     this.petBounce = true;
     this.floatingText = floatMsg || null;
     clearTimeout(this.petMoodTimer);
+    clearTimeout(this.moodFadeTimer);
     this.render();
+
+    if (showPill) {
+      // Hold visible for 2s, then smoothly fade out the mood sticker pill over 480ms!
+      this.moodFadeTimer = setTimeout(() => {
+        const sticker = document.querySelector(".pet-svg-wrap .mood-sticker");
+        if (sticker) sticker.classList.add("is-fading");
+      }, holdMs);
+    }
+
     this.petMoodTimer = setTimeout(() => {
       this.petMoodTemp = null;
+      this.showMoodPill = false;
       this.petBounce = false;
       this.floatingText = null;
-      // Avoid rebuilding root.innerHTML while a modal is open (eliminates modal flicker)
       if (this.modal || this.pricingModal) return;
       const pop = document.querySelector(".floating-pop");
       if (pop) pop.remove();
+      const sticker = document.querySelector(".pet-svg-wrap .mood-sticker");
+      if (sticker) sticker.remove();
       const wrap = document.querySelector(".pet-svg-wrap");
       if (wrap) wrap.classList.remove("pet-bouncing");
       if (this.shellMode === "app" && (this.route === "home" || this.route === "adopt")) {
         this.render();
       }
-    }, 1500);
+    }, showPill ? holdMs + 500 : holdMs);
+  },
+
+  previewPetPose(mood, lbl) {
+    clearTimeout(this.petMoodTimer);
+    clearTimeout(this.moodFadeTimer);
+    this.petMoodTemp = mood;
+    this.showMoodPill = false;
+    this.petBounce = false;
+    this.floatingText = lbl ? `${L("动作：", "Pose: ")}${lbl}` : null;
+    this.render();
+    if (lbl) {
+      this.petMoodTimer = setTimeout(() => {
+        this.floatingText = null;
+        const pop = document.querySelector(".floating-pop");
+        if (pop) pop.remove();
+      }, 1200);
+    }
   },
 
   hasUnlockedDailyCare() {
@@ -8358,8 +8430,11 @@ const app = {
       }
     ];
     saveState();
+    this.petMoodTemp = null;
+    this.showMoodPill = false;
     this.route = "home";
     this.triggerConfetti();
+    this.render({ resetAppScroll: true });
     this.toast(L(`领养成功！${pDisp} 已全端同步上线`, `Adopted! ${pDisp} synced across all devices`));
   },
 
@@ -8369,7 +8444,7 @@ const app = {
     this.state.starlight += 3;
     this.state.moodVal = Math.min(100, this.state.moodVal + 4);
     saveState();
-    this.setTempMood("petted", L("+3 星光 · 心情 +4", "+3 Starlight · Mood +4"));
+    this.setTempMood("petted", L("+3 星光 · 心情 +4", "+3 Starlight · Mood +4"), { showPill: true, durationMs: 2000 });
     this.checkMilestonesAndLevel(this.state.xp);
   },
 
@@ -8388,7 +8463,7 @@ const app = {
     this.state.careCount += 1;
     this.state.moodVal = Math.min(100, this.state.moodVal + 6);
     saveState();
-    this.setTempMood("eating", L("饱腹 +30 · 保障餐", "Fullness +30 · Comfort Meal"));
+    this.setTempMood("eating", L("饱腹 +30 · 保障餐", "Fullness +30 · Comfort Meal"), { showPill: true, durationMs: 2000 });
     this.checkMilestonesAndLevel(this.state.xp);
   },
 
@@ -8406,7 +8481,7 @@ const app = {
     this.state.starlight += 5;
     saveState();
     this.modal = null;
-    this.setTempMood("eating", L(`饱腹 +${item.hunger} · 心情 +${item.mood}`, `Fullness +${item.hunger} · Mood +${item.mood}`));
+    this.setTempMood("eating", L(`饱腹 +${item.hunger} · 心情 +${item.mood}`, `Fullness +${item.hunger} · Mood +${item.mood}`), { showPill: true, durationMs: 2000 });
     this.checkMilestonesAndLevel(this.state.xp);
   },
 
@@ -8708,7 +8783,7 @@ const app = {
     this.modal = null;
     this.island.expanded = false;
     this.route = "home";
-    this.setTempMood("eating", L("开饭啦！饱腹 +35", "Dinner Time! Fullness +35"));
+    this.setTempMood("eating", L("开饭啦！饱腹 +35", "Dinner Time! Fullness +35"), { showPill: true, durationMs: 2000 });
     this.checkMilestonesAndLevel(s.xp);
   },
 
@@ -8725,7 +8800,7 @@ const app = {
       actionLabel: L("去主页看", "View Home"),
       actionFn: "app.go('home')"
     });
-    this.setTempMood("petted", L("手表摸头 · 星光 +3", "Watch Pet · +3 Starlight"));
+    this.setTempMood("petted", L("手表摸头 · 星光 +3", "Watch Pet · +3 Starlight"), { showPill: true, durationMs: 2000 });
   },
 
   watchSyncHeartRate() {
@@ -8777,7 +8852,7 @@ const app = {
       actionLabel: L("玩绳结", "Play Rope"),
       actionFn: "app.triggerRopePlay(false)"
     });
-    this.setTempMood("bath", L("泡泡浴 · 整洁 +25", "Bubble Bath · Clean +25"));
+    this.setTempMood("bath", L("泡泡浴 · 整洁 +25", "Bubble Bath · Clean +25"), { showPill: true, durationMs: 2000 });
     this.bubbleTimer = setTimeout(() => {
       this.bubbleFxActive = false;
       const fx = document.querySelector(".bubble-fx-layer");
@@ -8844,6 +8919,7 @@ const app = {
       text: L(`${pName} 与小禾的蓝莓兔 Bobo 已在双端日历锁定综体羽球馆，羁绊值 +40！`, `${pName} & Xiaohe's Bobo locked Sports Hall on both phones -- Bond +40!`)
     });
     saveState();
+    this.triggerConfetti();
     this.pushIsland({
       tone: "social",
       title: L("小禾接受了邀约 · 周六 15:00", "Xiaohe Accepted · Sat 15:00"),
@@ -8851,7 +8927,6 @@ const app = {
       actionLabel: L("查看羁绊", "View Bond"),
       actionFn: "app.go('connect',{subTab:{connectTab:'bond'}})"
     });
-    this.triggerConfetti();
     this.toast(L("双机联动成功！小禾端已确认周六打球邀约", "Dual-phone sync complete! Saturday match confirmed."));
   },
 
@@ -8868,7 +8943,7 @@ const app = {
       actionLabel: L("回赞", "Cheer Back"),
       actionFn: "app.toggleLikePeer('buddy-lin','小禾（示例）')"
     });
-    this.setTempMood("eating", L("好友投喂 · 星光 +5", "Buddy Treat · +5 Starlight"));
+    this.setTempMood("eating", L("好友投喂 · 星光 +5", "Buddy Treat · +5 Starlight"), { showPill: true, durationMs: 2000 });
   },
 
   getAvailableCharityKm() {
@@ -9098,6 +9173,7 @@ const app = {
         saveState();
         this.modal = { type: "milestone", milestone: ms };
         this.triggerConfetti();
+        this.render();
         return true;
       }
     }
@@ -9107,6 +9183,7 @@ const app = {
     if (newLv > oldLv) {
       this.modal = { type: "levelup", level: newLv, tier: getLevelTier(newLv) };
       this.triggerConfetti();
+      this.render();
       return true;
     }
     return false;
@@ -9942,7 +10019,7 @@ const app = {
             ["jump", L("蹦跳", "Hop")],
             ["happy", L("摇尾星光", "Wag")]
           ].map(([m, label]) => `
-            <button type="button" class="pose-dot-btn ${(this.petMoodTemp || "happy") === m ? "active" : ""}" onclick="app.petMoodTemp='${m}';app.render()">${label}</button>
+            <button type="button" class="pose-dot-btn ${(this.petMoodTemp || "happy") === m ? "active" : ""}" onclick="app.previewPetPose('${m}')">${label}</button>
           `).join("")}
         </div>
         ${hasReal6 ? `<div style="font-size:0.72rem;color:var(--accent);font-weight:700;margin-top:6px">${L("✦ 6 组专属羊毛毡手绘动作已就绪，点击切换预览", "✦ 6 custom needle-felted poses ready -- tap to preview")}</div>` : `<div style="font-size:0.72rem;color:var(--ink-muted);margin-top:6px">${L("点击体验 6 态情绪动效（专属 6 态手绘动作包持续补齐中）", "Tap to preview 6 mood states (custom sprite pack expanding)")}</div>`}
@@ -10117,7 +10194,7 @@ const app = {
           ["jump", L("蹦跳", "Hop")],
           ["happy", L("摇尾", "Wag")]
         ].map(([m, lbl]) => `
-          <button type="button" class="pose-dot-btn ${curMood === m ? "active" : ""}" onclick="app.setTempMood('${m}', '${L("动作：", "Pose: ")}${lbl}')">${lbl}</button>
+          <button type="button" class="pose-dot-btn ${curMood === m ? "active" : ""}" onclick="app.previewPetPose('${m}', '${lbl}')">${lbl}</button>
         `).join("")}
       </div>
     ` : "";
@@ -10173,6 +10250,7 @@ const app = {
               equipped: s.equipped,
               customPhoto: s.customPhoto,
               customStyle: s.customStyle,
+              showMoodBadge: Boolean(this.showMoodPill || curMood === "begging"),
               size: "lg"
             })}
           </div>
@@ -10485,20 +10563,17 @@ const app = {
       const availKm = this.getAvailableCharityKm();
       body = `
         <div class="charity-hero-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px">
-            <div style="font-size:var(--text-heading);font-weight:800;color:var(--ink)">Guardian Pal · ${L("流浪动物公益守护", "Stray Animal Rescue")}</div>
+          <div class="charity-hero-top">
+            <span class="charity-kicker">Guardian Pal</span>
             <span class="charity-badge-live">${L("社会示范", "Pilot")}</span>
           </div>
-          <p style="margin:0 0 10px;font-size:var(--text-sm);color:var(--ink-secondary);line-height:1.55">
+          <h2 class="charity-hero-title">${L("流浪动物公益守护", "Stray Animal Rescue")}</h2>
+          <p style="margin:0 0 12px;font-size:var(--text-sm);color:var(--ink-secondary);line-height:1.58">
             ${L(
-              "真实运动折算暖心善意：每累计运动 10 分钟（折算 1 km 里程）= 1 g 口粮，或捐赠 20 运动积分 = 1 g 口粮，汇聚校园与合作公益池支持流浪猫狗喂养与科学 TNR 救助。",
-              "Turn real movement into real care: 1 km running mileage = 1 g kibble, or 20 Move Coins = 1 g kibble -- supporting campus & partner stray cat and dog shelters."
+              "真实运动折算暖心善意：将跑步累积的里程或运动积分捐赠给校园与合作救助站的流浪猫狗，助力日常喂养与科学 TNR 救助。",
+              "Turn real movement into real warmth: donate your running mileage or Move Coins to support daily feeding and scientific TNR care for campus & shelter stray animals."
             )}
           </p>
-          <div class="charity-rate-pills">
-            <span>${L("1 km 里程 = 1 g 口粮", "1 km Mileage = 1 g Food")}</span>
-            <span>${L("20 积分 = 1 g 口粮", "20 Coins = 1 g Food")}</span>
-          </div>
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center" class="num">
             <div class="tint-block" style="padding:10px 6px">
               <div style="font-size:var(--text-heading);font-weight:800;color:var(--accent)">${availKm.toFixed(1)} km</div>
@@ -10576,8 +10651,8 @@ const app = {
           `).join("") : `<div style="font-size:var(--text-sm);color:var(--ink-secondary)">${L("暂无捐赠记录。点上方按钮即可把你的跑步里程或积分变成流浪动物的口粮！", "No donations yet -- tap above to turn your mileage or coins into meals!")}</div>`}
           <div class="tint-block" style="margin-top:10px;font-size:0.75rem;color:var(--ink-muted)">
             ${L(
-              "透明机制说明：1 km 跑步里程 = 1 g 口粮，20 运动积分 = 1 g 口粮；合作公益平台与救助站定期回传采购凭证与动物动态（本页为课程社会示范项目原型）。",
-              "Transparency flow: 1 km = 1 g kibble, 20 Move Coins = 1 g kibble. Partner charities publish procurement receipts & rescue updates (Hackathon social impact prototype)."
+              "透明机制说明：用户运动里程与积分 → 公益配捐池核销 → 合作公益平台与救助站定期公示采购凭证与动物动态（本页为课程社会示范项目原型）。",
+              "Transparency flow: Verified workout mileage & coins → Sponsor matching pool → Partner charities publish procurement receipts & rescue updates (Hackathon social impact prototype)."
             )}
           </div>
         </div>
@@ -11004,13 +11079,12 @@ const app = {
                 `Your contribution delivered <strong style="color:var(--coral)">+${m.grams} g kibble</strong> to ${stLoc.location}, unlocking the Stray Guardian badge & +12 Starlight!`
               )}
             </p>
-            <div class="charity-cert-stats num">
+            <div class="charity-cert-stats charity-cert-stats-2 num">
               <div><strong>${s.charityGrams} g</strong><span>${L("累计已捐口粮", "Total Donated")}</span></div>
               <div><strong>${s.charityDonations || 1} ${L("次", "x")}</strong><span>${L("守护记录", "Donations")}</span></div>
-              <div><strong>1 km = 1 g</strong><span>${L("真实换算标准", "Rate")}</span></div>
             </div>
-            <a class="charity-cert-ext-link" href="https://gongyi.qq.com/" target="_blank" rel="noopener noreferrer">
-              ${L("前往腾讯公益参与更多流浪动物救助项目 ↗", "Explore More Rescue Projects on Tencent Charity ↗")}
+            <a class="charity-cert-ext-link" href="https://gongyi.qq.com/succor/detail.htm?id=3019930" target="_blank" rel="noopener noreferrer">
+              ${L("直达腾讯公益流浪动物救助项目 ↗", "Open Tencent Charity Rescue Project ↗")}
             </a>
             <button class="btn-primary" onclick="app.modal=null;app.render()">${L("收下公益守护证书", "Keep Certificate")}</button>
           </div>
@@ -11627,7 +11701,7 @@ const app = {
         <section class="showcase-section">
           <div class="showcase-inner">
             <h2 class="showcase-h2">${L("社会示范项目：Guardian Pal 跑出流浪动物的一顿饱饭", "Social Impact Pilot: Guardian Pal Stray Animal Rescue")}</h2>
-            <p class="showcase-desc">${L("让运动坚持升维为可持续的公益善意 -- 每 1 km 跑步里程 = 1 g 口粮，每 20 运动积分 = 1 g 口粮，并接入腾讯公益与中国小动物保护协会等公开渠道，助力流浪猫狗喂养与科学 TNR 救助。", "Turn consistency into kindness -- 1 km = 1 g food and 20 Move Coins = 1 g food, paired with verified public charity channels like Tencent Charity and CSAPA.")}</p>
+            <p class="showcase-desc">${L("让运动坚持升维为可持续的公益善意 -- 将跑步里程与运动积分汇聚至公益配捐池，并接入腾讯公益与中国小动物保护协会等公开渠道，助力流浪猫狗喂养与科学 TNR 救助。", "Turn consistency into kindness -- channel running mileage and Move Coins into verified rescue pools linked with Tencent Charity and CSAPA.")}</p>
             <div class="grid-3">
               ${CHARITY_STRAYS.map((rawSt) => {
                 const st = locStray(rawSt);
@@ -11932,7 +12006,7 @@ const app = {
               </div>
               <div style="display:flex;gap:8px;flex-wrap:wrap;flex-shrink:0">
                 <button type="button" class="btn-soft" onclick="app.go('explore',{subTab:{exploreTab:'charity'}})">${L("查看公益台账 →", "View Rescue Ledger →")}</button>
-                <a class="btn-secondary" style="text-decoration:none;display:inline-flex;align-items:center" href="https://gongyi.qq.com/" target="_blank" rel="noopener noreferrer">${L("腾讯公益官网 ↗", "Tencent Charity ↗")}</a>
+                <a class="btn-secondary" style="text-decoration:none;display:inline-flex;align-items:center" href="https://gongyi.qq.com/succor/detail.htm?id=3019930" target="_blank" rel="noopener noreferrer">${L("腾讯公益项目 ↗", "Tencent Charity ↗")}</a>
               </div>
             </div>
           </div>
